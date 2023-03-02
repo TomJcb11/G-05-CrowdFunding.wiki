@@ -27,9 +27,9 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 voir quoi mettre dans la description
 
 2. Description  du besoin 
-le client nous a donné ses exigeances à savoir 
- * le site doit être simple à utiliser (**ERGONIMIE**)
- * le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
+Le client nous a donné ses exigeances à savoir 
+ * Le site doit être simple à utiliser (**ERGONIMIE**)
+ * Le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
  * Le site mettra fin aux projets inactifs (**MISE EN SOMMEIL**)  
 3. Solution imaginée avec le client 
 

@@ -2,7 +2,7 @@
 
 1. Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Notre client s'apelle Timothé Paquet, né en 2001, à l'heure actuelle c'est un jeune intéressé par le développement durable et souhaite ajouter sa pierre à l'édifice pour cela il a fait appel à nous pour développer une plateforme innovante et ouverte à tout le monde. 
 
 # Contacts avec le client
 

@@ -17,18 +17,20 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 | 17/02/23     | 1 ère rencontre avec le client et établissement de ses besoins et d'éventuelles contraintes| le client nous a donné ses idées et nous allons préparer les notres|
-|              |                       |                    |
+| congé de carnaval|réunion avec le client pour lui faire part de nos idées de fonctionalité| noter son feedback|
 |              |                       |                    |
 
 
 # Description du Projet
 
 1. Contexte
+voir quoi mettre dans la description
 
 2. Description  du besoin 
-
-_[claire et complète + comment il se débrouille actuellement]_
-
+le client nous a donné ses exigeances à savoir 
+ * le site doit être simple à utiliser (**ERGONIMIE**)
+ * le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
+ * Le site mettra fin aux projets inactifs (** MISE EN SOMMEIL**)  
 3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_

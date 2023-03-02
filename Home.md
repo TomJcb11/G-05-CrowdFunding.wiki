@@ -5,9 +5,9 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Jacob Thomas | TomJcb11 | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Apostolidis Alex | [pseudo] | [Lien US] | [Lien US] 
+Delaunois Louis | [pseudo] | [Lien US] | [Lien US] 
+Charlot Louis | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet

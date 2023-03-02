@@ -30,7 +30,7 @@ voir quoi mettre dans la description
 le client nous a donné ses exigeances à savoir 
  * le site doit être simple à utiliser (**ERGONIMIE**)
  * le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
- * Le site mettra fin aux projets inactifs (** MISE EN SOMMEIL**)  
+ * Le site mettra fin aux projets inactifs (**MISE EN SOMMEIL**)  
 3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_

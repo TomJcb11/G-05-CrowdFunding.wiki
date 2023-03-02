@@ -28,9 +28,10 @@ voir quoi mettre dans la description
 
 2. Description  du besoin 
 Le client nous a donné ses exigeances à savoir 
- * Le site doit être simple à utiliser (**ERGONIMIE**)
+ * Le site doit être simple à utiliser (**ERGONOMIE**)
  * Le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
- * Le site mettra fin aux projets inactifs (**MISE EN SOMMEIL**)  
+ * Le site mettra fin aux projets inactifs (**MISE EN SOMMEIL**)
+ * Chaque utilisateurs devra pouvoir lancer son projet (**ACCESSIBILITÉ **)
 3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_

@@ -12,7 +12,7 @@ Jacob Thomas | TomJcb11 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+plateforme de récolte de fond type crowdfunding pour des projets orientés développement durable 
 
 ## Technologies choisies
 

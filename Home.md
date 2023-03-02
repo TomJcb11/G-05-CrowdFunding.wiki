@@ -16,9 +16,9 @@ IL s'agit d'une plateforme de récolte de fond type crowdfunding pour des projet
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node JS & base de données relationelle type sql
+* Frontend : framework JS Angular
+* ...
 
 ## Site du projet
 
@@ -27,8 +27,8 @@ IL s'agit d'une plateforme de récolte de fond type crowdfunding pour des projet
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/w/projetdev63)
+* [Gestionnaire de temps](https://app.clockify.me/projects/63ff6e368eb7f2170ff1c9ef/edit#status)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)

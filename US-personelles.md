@@ -44,7 +44,7 @@ Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple 
 * Un bouton intitulé "Mes Projets" et qui nous redirige vers la page mes Projets (cfr. US personelle de Lucian)
 * Un Bouton profil sui nous redirige vers un récapitulatif de vos informations (addresse e-mail de connexion, coordonées banquaires,.....) classiques dans une section profil
 * Une NavBar reprenant les différents Tag (sous forme de boutons qui feront des requètes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de dévellopement durable de l'ONU (Pauvreté,Famine,...) afin d'afficher les projet appropriés
-* 3 cadres par ligne  représentant chacun un projet. On voit le nom de ce projet ainsi que la somme objectifà récolter et son état( vert en cours/ rouge fermé car accomplit et gris fermé car pas assez actif
+* 3 cadres par ligne  représentant chacun un projet. On voit le nom de ce projet ainsi que la somme objectifà récolter et son état( vert en cours/ rouge fermé car accomplit et gris fermé car pas assez actif. Deplus lorsqu'on place la souris ou que l'on clique sur un projet on peut voir sa descriptin un petit texte récapitulant la nature du projet. 
 
 ## US perso étudiant 2 [Delaunois Louis]
 

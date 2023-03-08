@@ -61,9 +61,17 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 3. Bilan
 
-## US perso étudiant 4 [nom étud. 4]
+## US perso étudiant 4 Lucian Charlot
 
 ### 1. Analyse de la US individuelle
+#### 1. Visualiser mes projets
+En tant qu'utilisateur de la plateforme, je voudrais pouvoir avoir une vue d'ensemble des mes projets, afin de pouvoir gérer mes différents projets
+![my_projects](https://user-images.githubusercontent.com/91597965/223739510-1e90fd70-7bb6-4861-9e0a-5f44b3d386f5.jpg)
+#### 2.	Créer son propre projet
+En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre projet (et en devenir l’administrateur), afin de lui permettre de récolter des fonds ou de rencontrer des bénévoles
+#### 3. Modifier son propre projet 
+En tant qu’administrateur de mon projet, je voudrais pouvoir modifier mon propre projet, afin de pouvoir mettre le mettre a jour sur d'éventuelle nouvelles d'avancement du projet 
+
 
 * [lien vers la description de la US](https://url_to_fill)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)

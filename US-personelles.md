@@ -1,6 +1,6 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1 [nom étud. 1]
+## US perso étudiant 1 [Jacob Thomas]
 
 ### 1. Analyse de la US individuelle
 

@@ -62,7 +62,7 @@ Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple 
 
 ### 3. Bilan
 
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 3 [Alex Apostolidis]
 
 ### 1. Analyse de la US individuelle
 
@@ -70,6 +70,30 @@ Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple 
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
 ### 2. Présentation de la US individuelle
+
+En tant qu'utilisateur je souhaite pouvoir accéder a mon profil utilisateur afin de pouvoir modifier, consulter et supprimer mes données utilisateur sur le site.
+
+- Description de la page :
+
+Dans la partie haute du site on retrouve le logo, si on click sur le logo on est ramener sur la page d'acceuil. On a toujours la bar de recherche et le bouton "mes projets" qui ramène a la page des projets, et le logo de l'utilisateur qui le ramène sur son profil, et on a toujours le menu avec les bouton.
+
+Sur la partie inférieur du site on est sur le profil de l'utilisateur. On y retrouve les éléments suivant (tout ce qui est décrit plus bas sera modifiable et/ou supprimable) :
+- Sur le coin gauche son logo.
+- Son identifiant qui lui servira a se connecter sur le site et le mot de passe également.
+- Son nom de famille, son prénom, sa date de naissance, son numéro de téléphone, son adresse, son adresse mail et sa biographie.
+- Ensuite sera préciser le moyen de paiement qu'il à configurer pour faire des dons a des projet.
+- Tout en bas de ces information générales un bouton qui lui permettra de changé donc toutes ces informations décrite ci-dessus.
+- Si il a cliquer sur ce bouton alors il pourra modifier son profil et le bouton sera remplacer par 2 autres bouton, un bouton de validation et un bouton d'annulation.
+- En dessous de son logo un bouton lui permettra de supprimer son compte.
+- Si l'utilisateur est en pleine modification de son profil et qu'il change de page alors sa modification sera annuler automatiquement.
+
+![image2](https://user-images.githubusercontent.com/115076071/223875921-dff22dd2-0268-4ffe-8933-55e45f092896.png)
+![image](https://user-images.githubusercontent.com/115076071/223875984-ac7e351d-e364-4221-8bfe-43707e8d82e6.png)
+![image3](https://user-images.githubusercontent.com/115076071/223875994-99db99d3-3a9b-467d-923e-cc6c98f46160.png)
+
+Comment elle intéragit avec la db :
+
+Toutes les information de l'utilisateur son stocké sur la db, le site récupèrera donc ces information depuis la db pour les afficher sur son profil. Si l'utilisateur veut modifier ses information tant que il n'a pas valider la modification alors la db ne sera pas modifier.
 
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 

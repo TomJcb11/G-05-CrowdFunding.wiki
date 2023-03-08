@@ -35,6 +35,17 @@ Cette vidéo doit contenir :
 
 _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
 
+### 1. Analyse de l'US individuelle: Page d'acceuil du site
+
+Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple et épuré. Pour cela je place:
+
+* Le logo présent sur toute les page du site et qui si on le clique nous ramène sur l'acceuil du site
+* Un widget Searchbar qui permet de chercher de façon précise un projet
+* Un bouton intitulé "Mes Projets" et qui nous redirige vers la page mes Projets (cfr. US personelle de Lucian)
+* Un Bouton profil sui nous redirige vers un récapitulatif de vos informations (addresse e-mail de connexion, coordonées banquaires,.....) classiques dans une section profil
+* Une NavBar reprenant les différents Tag (sous forme de boutons qui feront des requètes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de dévellopement durable de l'ONU (Pauvreté,Famine,...) afin d'afficher les projet appropriés
+* 3 cadres par ligne  représentant chacun un projet. On voit le nom de ce projet ainsi que la somme objectifà récolter et son état( vert en cours/ rouge fermé car accomplit et gris fermé car pas assez actif
+
 ## US perso étudiant 2 [Delaunois Louis]
 
 ### 1. Analyse de la US individuelle

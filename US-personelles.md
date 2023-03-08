@@ -46,6 +46,9 @@ Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple 
 * Une NavBar reprenant les différents Tag (sous forme de boutons qui feront des requètes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de dévellopement durable de l'ONU (Pauvreté,Famine,...) afin d'afficher les projet appropriés
 * 3 cadres par ligne  représentant chacun un projet. On voit le nom de ce projet ainsi que la somme objectifà récolter et son état( vert en cours/ rouge fermé car accomplit et gris fermé car pas assez actif. Deplus lorsqu'on place la souris ou que l'on clique sur un projet on peut voir sa descriptin un petit texte récapitulant la nature du projet. 
 
+![Capture](https://user-images.githubusercontent.com/113931682/223861854-6a4eb2e3-028f-43d2-a355-831287e0a99d.PNG)
+
+
 ## US perso étudiant 2 [Delaunois Louis]
 
 ### 1. Analyse de la US individuelle

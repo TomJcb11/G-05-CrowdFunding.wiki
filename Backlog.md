@@ -1,12 +1,15 @@
 # Liste des utilisateurs
+* Administrateur : 
+  *  Utilisateur ayant tous les accès aux fonctionnalités publiques type : 
+    * accès au compte
+    * don
+    * chat
+  *  et privées : 
+    * administration et gestion du site 
+  *  Il doit avoir droit de modification / suppression / ajout sur tout élément du site.
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
-
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Visiteur - donateur : Utilisateur ayant accès aux fonctionnalités
+* Visiteur - Gestionnaire de projet(s) : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
 # User Stories
 

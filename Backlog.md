@@ -32,17 +32,36 @@
 
 Voici Marie une jeune femme de 21 ans qui souhaite s'investir dans le développement durable, elle cherche à participer de manière active et est prête à partir en tant que benévole. Elle veut utiliser correctement le site sans chercher/exploiter les failles du site.
 
-![136-1362377_download-lisa-the-simpsons-png](https://user-images.githubusercontent.com/113931682/223976015-1941254d-36f8-4534-b2e7-a39b74a997df.png)
+![image](https://user-images.githubusercontent.com/113931682/223987368-5c78f895-3638-41c0-b288-27f7bec6b237.png)
+
+## Jules 75 ans, organisateur
+
+Voici Jules, un pensionné qui organise des événements humanitaire et qui souhaite trouver des donateurs. Il veut utiliser le site correctement  afin lancer ses projets .
+![grampasimpson_1](https://user-images.githubusercontent.com/113931682/223988951-f9b654ba-f00f-442b-868e-4218d5945c37.jpeg)
+
+## Kévin 14 ans, troll
+
+Voici Kévin, pas particulièrement intéressé il souhaite juste s'amuser en perturbant un projet (exploitations de failles, messages intempestifs,...).
+![A-6944730-1548288292-5343](https://user-images.githubusercontent.com/113931682/223989925-efe18aed-7536-4183-8c8d-49ee30aac4f3.jpeg)
+
+## Tony 40 ans, escroc
+
+Voici Tony, un escroc qui souhaite se faire un maximum d'argent peu importe la provenance.
+Il n'hésitera pas à lancer de faux projets afin d’escroquer des gens
+![a0caef29cb55b1eb50a24d7e116921ec](https://user-images.githubusercontent.com/113931682/223991292-034fa612-e7fe-463b-bc26-27abbfbef671.png)
 
 # User Stories
 
 _[Toutes les User Stories utiles pour réaliser l'application._
+
+
 _Elles doivent être nommées comme demandées et TRIEES PAR ORDRE DE PRIORITE, chacune avec un code/numéro unique._
 _Les plus prioritaire doivent être bien décrites comme demandée._
 _ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
 
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 ***
+
 
 1. En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre projet (et en devenir l’administrateur), afin de lui permettre de récolter des fonds ou de rencontrer des bénévoles. 
 Importance: 5/5

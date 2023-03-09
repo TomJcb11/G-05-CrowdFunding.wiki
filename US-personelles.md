@@ -105,13 +105,6 @@ Toutes les information de l'utilisateur son stocké sur la db, le site récupèr
 ### 1. Analyse de la US individuelle
 #### 1. Visualiser mes projets
 En tant qu'utilisateur de la plateforme, je voudrais pouvoir avoir une vue d'ensemble des mes projets, afin de pouvoir gérer mes différents projets
-* Le logo présent sur toute les page du site et qui si on le clique nous ramène sur l'acceuil du site
-* Un widget Searchbar qui permet de chercher de façon précise un projet
-* Un bouton intitulé "Mes Projets" et qui nous redirige vers la page mes Projets 
-* Un Bouton profil nous redirige vers un récapitulatif de vos informations (adresse e-mail de connexion, coordonnées bancaires,.....) classiques dans une section profil
-* Une NavBar reprenant les différents Tag (sous forme de boutons qui feront des requêtes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de développement durable de l'ONU (Pauvreté,Famine,...) afin d'afficher les projet appropriés
-* 3 cadres par ligne  représentant chacun un projet. Deplus lorsqu'on place la souris ou que l'on clique sur un projet on peut voir sa description un petit texte récapitulant la nature du projet. En cliquant sur un projet il y aura la possibilité de modifier le projet dans sa description, l'avancement des récoltes, ...
-* En bas a droite un bouton sera présent pour pouvoir rajouter un nouveau projet. 
 ![my_projects](https://user-images.githubusercontent.com/91597965/223739510-1e90fd70-7bb6-4861-9e0a-5f44b3d386f5.jpg)
 #### 2.	Créer son propre projet
 En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre projet (et en devenir l’administrateur), afin de lui permettre de récolter des fonds ou de rencontrer des bénévoles

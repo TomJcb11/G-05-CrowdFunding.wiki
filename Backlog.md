@@ -106,6 +106,7 @@ Importance: 2/5
   * Un statut (en cours/ terminé/ mis en sommeil)
 Importance: 5/5
 ***
+22. En tant qu'utilisateurs du site je souhaite avoir une page d'acceuil simple et épurée dans laquelle je retrouve tous les outils necéssaires comme des boutons pour nous rediriger vers l'acceuil, le profil, mes projets, 
 
 
 [Pour rappel :

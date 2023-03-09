@@ -66,6 +66,9 @@ En tant qu'utilisateur du site je veux pouvoir visualiser depuis la page d'acceu
     * Les visiteurs peuvent entrer le montant qu'ils souhaitent donner.
     * Les paiements sont sécurisés et les informations personnelles des donateurs sont protégées.
 
+* Importance : 
+    * 5/5 
+
 * Estimation de la complexité :
     * Je considère que cette fonctionnalité est de complexité modérée. Elle nécessite l'intégration de différents modes de paiement, la mise en place d'une interface utilisateur conviviale et la garantie de la sécurité des données des donateurs.
 

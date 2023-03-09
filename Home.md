@@ -12,7 +12,7 @@ Charlot Louis | Luciancharlot | [Lien US] | [Lien US]
 
 ## Description du projet
 
-IL s'agit d'une plateforme de récolte de fond type Crowdfunding pour des projets orientés développement durable 
+Il s'agit d'une plateforme de récolte de fond type Crowdfunding pour des projets orientés développement durable 
 
 ## Technologies choisies
 

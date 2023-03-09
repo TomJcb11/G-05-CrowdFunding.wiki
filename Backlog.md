@@ -28,8 +28,11 @@
      * avoir accès à des informations privées relatives au projet uniquement disponibles pour les organisateurs (et admins du site)
 
 # Utilisateurs Type /Personna
-## Marie 21 ans ,
+## Marie 21 ans, investie en développement durable
 
+Voici Marie une jeune femme de 21 ans qui souhaite s'investir dans le développement durable, elle cherche à participer de manière active et est prête à partir en tant que benévole. Elle veut utiliser correctement le site sans chercher/exploiter les failles du site.
+
+![136-1362377_download-lisa-the-simpsons-png](https://user-images.githubusercontent.com/113931682/223976015-1941254d-36f8-4534-b2e7-a39b74a997df.png)
 
 # User Stories
 
@@ -40,6 +43,7 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 ***
+
 1. En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre projet (et en devenir l’administrateur), afin de lui permettre de récolter des fonds ou de rencontrer des bénévoles. 
 Importance: 5/5
 ***

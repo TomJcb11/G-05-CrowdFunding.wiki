@@ -27,6 +27,10 @@
      * interagir avec le chat du projet d'un point de vue "modérateur" 
      * avoir accès à des informations privées relatives au projet uniquement disponibles pour les organisateurs (et admins du site)
 
+# Utilisateurs Type /Personna
+## Marie 21 ans ,
+
+
 # User Stories
 
 _[Toutes les User Stories utiles pour réaliser l'application._

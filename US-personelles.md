@@ -37,6 +37,7 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 1. Analyse de l'US individuelle: Page d'acceuil du site
 
+En tant qu'utilisateur du site je veux pouvoir visualiser depuis la page d'acceuil toutes les informations significatives afin de pouvoir naviguer dans le contenu du site.
 Je veux pouvoir tous visualiser depuis l'acceuil du site tout en restant simple et épuré. Pour cela je place:
 
 * Le logo présent sur toute les page du site et qui si on le clique nous ramène sur l'acceuil du site

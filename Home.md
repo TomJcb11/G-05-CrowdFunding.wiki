@@ -7,7 +7,8 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 Jacob Thomas | TomJcb11 | [Lien US] | [Lien US] 
 Apostolidis Alex | AlexApostolidis | [Lien US] | [Lien US] 
 Delaunois Louis | Louidgi-Git | [Lien US] | [Lien US] 
-Charlot Louis | Luciancharlot | [Lien US] | [Lien US] 
+Charlot Louis | Luciancharlot | [Lien US] | [Lien US]
+
 
 
 ## Description du projet

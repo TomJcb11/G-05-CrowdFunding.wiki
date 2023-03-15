@@ -4,7 +4,16 @@ _[Schéma représentant l'architecture de l'application Web]_
 ![image](https://user-images.githubusercontent.com/120590260/225329089-c6d5e67f-024f-406f-b448-42b85d5055be.png)
 
 _[Explication textuelle du schéma]_
-L'utilisateur utilise l'interface du site en entrant et recevant des données. Le tout est géré et communique avec le FrontEnd (Angular). Ce FrontEnd envoie lui les requêtes du client vers une API RESTfull, qui fait jonction entre le FrontEnd et le Backend (NodeJS). Le BackEnd quant à lui interagit avec une base de donnée (MySQL) pour aller chercher ou stocker les données demandées.
+
+_[ Toute information technique utile au projet.]_
+
+[ Pour rappel :
+
+- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
+- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
+- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
+]
+
 # Backend
 
 **[Express.js]**
@@ -42,6 +51,22 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 [Technologie choisie]
 
 1. Justification du choix 
+## Différences entre MySQL et MongoDB
+
+- **Type de base de données :** MySQL est une base de données relationnelle, tandis que MongoDB est une base de données NoSQL.
+- **Structure de données :** MySQL stocke des données dans des tables avec des relations prédéfinies, tandis que MongoDB stocke des données sous forme de documents JSON dans des collections.
+- **Schéma de données :** MySQL a un schéma de données rigide, ce qui signifie que les champs de données doivent être définis à l'avance, tandis que MongoDB a un schéma de données souple, ce qui signifie que les champs de données peuvent être ajoutés ou modifiés à tout moment.
+- **Scalabilité :** MySQL peut être évolutif, mais nécessite souvent des modifications de schéma pour supporter des charges de travail plus importantes, tandis que MongoDB peut facilement évoluer en ajoutant simplement des nœuds à un cluster existant.
+- **Performances :** MySQL est généralement plus lent que MongoDB pour des opérations de lecture et d'écriture de données en raison de son architecture relationnelle, tandis que MongoDB est conçu pour être très performant pour les opérations de lecture et d'écriture de données.
+
+## Pourquoi MongoDB est mieux pour notre projet
+
+Pour notre projet de site de crowdfunding, MongoDB serait un meilleur choix pour plusieurs raisons :
+
+- **Flexibilité :** MongoDB est bien adapté pour stocker des données non structurées, ce qui est pertinent pour notre projet où chaque projet peut avoir des contenus différents associés.
+- **Évolutivité :** MongoDB est facilement évolutif et peut être déployé sur des clusters de serveurs pour gérer des charges de travail plus importantes. Cela signifie que notre site  peut facilement croître au fil du temps sans avoir à changer de base de données.
+- **Performances :** MongoDB est conçu pour être très performant, ce qui est important pour notre site où les utilisateurs peuvent fréquemment ajouter ou modifier des informations sur les projets.
+- **Écosystème :** MongoDB est livré avec un écosystème de logiciels et de bibliothèques connexes qui peuvent nous aider à créer et à maintenir notre site.
 
 2. Diagrammes
 

@@ -60,5 +60,20 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://user-images.githubusercontent.com/115076071/225457526-f42d43f4-5653-46e0-abef-8c8fb32cc47f.png)
+
+explication :
+
+Projet :
+
+- Un projet peut avoir plusieurs contribution mais peut ne pas en avoir, par contre une contribution aura forcément un projet mais sera associé a 1 seul projet.
+- Un projet est associé a 1 et 1 seul ODD, mais une ODD peut être associé a plusieur projet mais peu n'être associé a aucun projet.
+- Un projet aura forcément 1 et 1 seul status, mais un status peut avoir de 0 à n projet.
+- Un projet peut avoir plusieur commentaire, mais un commentaire sera associé a 1 seul projet.
+
+Utilisateur :
+
+- Un utilisateur peut ne pas contribuer a un projet mais il peut aussi contribuer a plusieur, une contribution sera associé a 1 seul utilisateur.
+- Un utilisateur peut poster plusieur commentaire, mais un commentaire appartiendra a 1 seul utilisateur.
+- Un utilisateur n'aura qu'un seul moyen de paiement, mais un moyen de paiement peut avoir plusieur utilisateur.
+- Un utilisateur possède un seul pays, mais un pays peut avoir plusieurs utilisateur.

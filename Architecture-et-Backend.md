@@ -48,9 +48,7 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 
 # Base de données 
 
-[Technologie choisie]
-
-1. Justification du choix 
+[MongoDB]
 ## Différences entre MySQL et MongoDB
 
 - **Type de base de données :** MySQL est une base de données relationnelle, tandis que MongoDB est une base de données NoSQL.

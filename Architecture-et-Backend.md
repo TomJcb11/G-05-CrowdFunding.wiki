@@ -4,7 +4,7 @@ _[Schéma représentant l'architecture de l'application Web]_
 ![image](https://user-images.githubusercontent.com/120590260/225329089-c6d5e67f-024f-406f-b448-42b85d5055be.png)
 
 _[Explication textuelle du schéma]_  
-
+L'utilisateur interagit avec le FrontEnd (ANGULAR) via L'interface du site. L'ensemble des requête est géré par le BackEnd qui communique lui avec une API. Cette API fait jonction entre FRONT et BACKend. Le BackEnd (NodeJS) lui, reçoit les requêtes et interagit avec la base de donnée (MySQL) afin qu'elle lui renvoie les données demandées, ou les stocke.
 _[ Toute information technique utile au projet.]_
 
 [ Pour rappel :

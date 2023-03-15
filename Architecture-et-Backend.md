@@ -7,14 +7,6 @@ _[Schéma représentant l'architecture de l'application Web]_
 _[Explication textuelle du schéma]_  
   
 L'utilisateur interagit avec le FrontEnd (ANGULAR) via L'interface du site. L'ensemble des requête est géré par le BackEnd qui communique lui avec une API. Cette API fait jonction entre FRONT et BACKend. Le BackEnd (NodeJS) lui, reçoit les requêtes et interagit avec la base de donnée (MySQL) afin qu'elle lui renvoie les données demandées, ou les stocke.
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
 
 # Backend
 

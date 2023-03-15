@@ -4,16 +4,7 @@ _[Schéma représentant l'architecture de l'application Web]_
 ![image](https://user-images.githubusercontent.com/120590260/225329089-c6d5e67f-024f-406f-b448-42b85d5055be.png)
 
 _[Explication textuelle du schéma]_
-
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
-
+L'utilisateur utilise l'interface du site en entrant et recevant des données. Le tout est géré et communique avec le FrontEnd (Angular). Ce FrontEnd envoie lui les requêtes du client vers une API RESTfull, qui fait jonction entre le FrontEnd et le Backend (NodeJS). Le BackEnd quant à lui interagit avec une base de donnée (MySQL) pour aller chercher ou stocker les données demandées.
 # Backend
 
 **[Express.js]**

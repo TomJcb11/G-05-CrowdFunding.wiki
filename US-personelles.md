@@ -134,6 +134,7 @@ En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre
 #### 3. Modifier son propre projet 
 En tant qu’administrateur de mon projet, je voudrais pouvoir modifier mon propre projet, afin de pouvoir mettre le mettre a jour sur d'éventuelle nouvelles d'avancement du projet 
 
+## US perso étudiant 5 Perremans Emilien
 
 * [lien vers la description de la US](https://url_to_fill)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)

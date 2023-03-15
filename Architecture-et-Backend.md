@@ -43,22 +43,20 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 # Base de données 
 
 [MongoDB]
-## Différences entre MySQL et MongoDB
+## Différences entre MongoDB, MySQL et Cassandra
+* Type de base de données : MongoDB et Cassandra sont des bases de données NoSQL, tandis que MySQL est une base de données SQL relationnelle.
+* Structure de données : MongoDB stocke des données sous forme de documents BSON (JSON binaire) dans des collections, tandis que Cassandra stocke des données dans des colonnes de familles de colonnes et MySQL utilise des tables avec des relations entre elles.
+* Schéma de données : MongoDB et Cassandra ont des schémas de données souples, ce qui signifie que les champs de données peuvent être ajoutés ou modifiés à tout moment. MySQL a un schéma de données rigide qui nécessite une définition de schéma initiale pour chaque table.
+* Scalabilité : MongoDB et Cassandra peuvent facilement évoluer en ajoutant simplement des nœuds à un cluster existant, tandis que MySQL nécessite une architecture de mise à l'échelle plus complexe.
+* Performances : MongoDB est conçu pour être très performant pour les opérations de lecture et d'écriture de données, tandis que Cassandra est souvent considéré comme plus performant pour les opérations de lecture et MySQL pour les opérations de jointure. Cependant, les performances peuvent varier en fonction de la configuration et de la taille des données.
+* Requêtes : MongoDB prend en charge des requêtes riches en fonctionnalités avec une syntaxe similaire à SQL, tandis que Cassandra utilise une syntaxe de requête basée sur CQL (Cassandra Query Language) et MySQL utilise une syntaxe de requête SQL standard.
+* Pourquoi MongoDB est mieux pour notre projet
+## Pour notre projet de site de crowdfunding, MongoDB serait un meilleur choix pour plusieurs raisons :
 
-- **Type de base de données :** MySQL est une base de données relationnelle, tandis que MongoDB est une base de données NoSQL.
-- **Structure de données :** MySQL stocke des données dans des tables avec des relations prédéfinies, tandis que MongoDB stocke des données sous forme de documents JSON dans des collections.
-- **Schéma de données :** MySQL a un schéma de données rigide, ce qui signifie que les champs de données doivent être définis à l'avance, tandis que MongoDB a un schéma de données souple, ce qui signifie que les champs de données peuvent être ajoutés ou modifiés à tout moment.
-- **Scalabilité :** MySQL peut être évolutif, mais nécessite souvent des modifications de schéma pour supporter des charges de travail plus importantes, tandis que MongoDB peut facilement évoluer en ajoutant simplement des nœuds à un cluster existant.
-- **Performances :** MySQL est généralement plus lent que MongoDB pour des opérations de lecture et d'écriture de données en raison de son architecture relationnelle, tandis que MongoDB est conçu pour être très performant pour les opérations de lecture et d'écriture de données.
-
-## Pourquoi MongoDB est mieux pour notre projet
-
-Pour notre projet de site de crowdfunding, MongoDB serait un meilleur choix pour plusieurs raisons :
-
-- **Flexibilité :** MongoDB est bien adapté pour stocker des données non structurées, ce qui est pertinent pour notre projet où chaque projet peut avoir des contenus différents associés.
-- **Évolutivité :** MongoDB est facilement évolutif et peut être déployé sur des clusters de serveurs pour gérer des charges de travail plus importantes. Cela signifie que notre site  peut facilement croître au fil du temps sans avoir à changer de base de données.
-- **Performances :** MongoDB est conçu pour être très performant, ce qui est important pour notre site où les utilisateurs peuvent fréquemment ajouter ou modifier des informations sur les projets.
-- **Écosystème :** MongoDB est livré avec un écosystème de logiciels et de bibliothèques connexes qui peuvent nous aider à créer et à maintenir notre site.
+* Flexibilité : MongoDB est bien adapté pour stocker des données non structurées telles que des vidéos, des images et des documents, ce qui est pertinent pour notre projet où chaque projet peut avoir des contenus différents associés.
+* Évolutivité : MongoDB est facilement évolutif et peut être déployé sur des clusters de serveurs pour gérer des charges de travail plus importantes. Cela signifie que notre site de crowdfunding peut facilement croître au fil du temps sans avoir à changer de base de données.
+* Performances : MongoDB est conçu pour être très performant pour les opérations de lecture et d'écriture de données, ce qui est important pour notre site de crowdfunding où les utilisateurs peuvent fréquemment ajouter ou modifier des informations sur les projets.
+* Écosystème : MongoDB est livré avec un écosystème de logiciels et de bibliothèques connexes qui peuvent nous aider à créer et à maintenir notre site de crowdfunding.
 
 2. Diagrammes
 

@@ -31,11 +31,11 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-En définitive nous allons utiliser Express.js pour sa simplicité (on conserve du javascript) et sa modulabilité (grande quantité de module à disposition) sans négliger les performances.
+Nous avons choisi ExpressJS car notre application doit effectuer de nombreuses requêtes en lecture et écriture. Il est donc nécessaire que le thread ne soit pas bloqué et que les requêtes soient asynchrones. La rapidité et les performances du langage sont essentielles car la page d'accueil sera modifiée en temps réel avec l'apparition de nouveaux projets. La communauté active est également un avantage car nous trouverons suffisamment de documentation pour nos besoins, et le langage est constamment amélioré et mis à jour avec la communauté. En outre, ExpressJS n'est pas un logiciel propriétaire, ce qui signifie que toutes les fonctionnalités sont entièrement gratuites.
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+![image](https://user-images.githubusercontent.com/115076071/225433558-b5197040-188c-4199-ac51-64f0b4c21794.png)
 
 3. Diagramme de classes UML
 

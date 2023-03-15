@@ -3,7 +3,7 @@
 _[Schéma représentant l'architecture de l'application Web]_
 ![image](https://user-images.githubusercontent.com/120590260/225329089-c6d5e67f-024f-406f-b448-42b85d5055be.png)
 
-_[Explication textuelle du schéma]_
+_[Explication textuelle du schéma]_  
 
 _[ Toute information technique utile au projet.]_
 

@@ -16,17 +16,21 @@ _[ Toute information technique utile au projet.]_
 
 # Backend
 
-**[Technologie choisie]**
+**[Express.js]**
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+|                | **Express.js** | **ASP.NET** | **Ruby on Rails** |
+| -------------- | -------------- | ----------- | ----------------- |
+| Langage de programmation | JavaScript | C# ou Visual Basic | Ruby |
+| Architecture | Orienté middleware | Orienté objet | Orienté objet |
+| Base de données | Compatible avec une large gamme de bases de données | Compatible avec une large gamme de bases de données | Compatible avec une large gamme de bases de données |
+| Caractéristiques | Minimaliste, flexible, rapide, idéal pour les API RESTful et les applications web en temps réel | Robuste, sécurisé, idéal pour les applications web complexes et les applications d'entreprise | Facile à utiliser, rapide à développer, idéal pour les applications web complexes |
+| Communauté | Très active | Active | Active |
+| Avantages | - Simple et facile à utiliser pour les développeurs débutants. <br> - Rapide et performant pour les applications web en temps réel. <br> - Compatible avec une large gamme de bases de données. | - Robuste et sécurisé pour les applications web complexes et les applications d'entreprise. <br> - Compatible avec une large gamme de bases de données. <br> - Large écosystème et grande communauté de développeurs. | - Rapide à développer grâce à ses conventions et sa facilité d'utilisation. <br> - Idéal pour les applications web complexes. <br> - Compatible avec une large gamme de bases de données. |
+| Inconvénients | - Trop minimaliste pour les applications web complexes. <br> - Peut nécessiter l'ajout de nombreux modules pour obtenir toutes les fonctionnalités souhaitées. <br> - La flexibilité peut entraîner un code difficile à maintenir. | - Lourd et complexe pour les projets simples. <br> - Peut nécessiter une configuration supplémentaire pour obtenir toutes les fonctionnalités souhaitées. <br> - Le langage C# peut être difficile à apprendre pour les débutants. | - Moins performant que certaines autres technologies. <br> - Les conventions peuvent être restrictives pour certains projets. <br> - Le framework peut être lourd pour les projets simples. |
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+en définitive nous allons utiliser Express.js pour sa simplicité (on conserve du javascript) et sa modulabilité (grande quantité de module à disposition) sans négliger les performances.
 
 2. Organisation du code
 

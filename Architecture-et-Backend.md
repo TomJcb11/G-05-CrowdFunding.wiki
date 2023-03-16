@@ -31,7 +31,9 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 
 ![image](https://user-images.githubusercontent.com/120590260/225546524-3060baf9-849a-44ae-ac0a-b91eb366c9f2.png)
 
-3. Fonctionnement
+3. Fonctionnement  
+
+Cfr. détails du schéma 
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 

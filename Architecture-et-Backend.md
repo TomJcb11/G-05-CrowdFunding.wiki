@@ -35,8 +35,6 @@ En définitive nous allons utiliser Express.js pour sa simplicité (on conserve 
 
 Cfr. détails du schéma 
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
-
 # Base de données 
 
 [MongoDB]

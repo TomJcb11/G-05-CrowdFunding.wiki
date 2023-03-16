@@ -28,8 +28,7 @@ L'utilisateur interagit avec le FrontEnd (ANGULAR) via L'interface du site. L'en
 En définitive nous allons utiliser Express.js pour sa simplicité (on conserve du javascript) et sa modulabilité (grande quantité de module à disposition) sans négliger les performances.
 
 2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+![image](https://user-images.githubusercontent.com/120590260/225546524-3060baf9-849a-44ae-ac0a-b91eb366c9f2.png)
 
 3. Diagramme de classes UML
 

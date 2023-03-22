@@ -1,9 +1,57 @@
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**[Angular]**
 
-1. Justification du choix du framework JS
+## 1. Justification du choix du framework JS
+
+Dans le cadre de notre projet, il nous est demandé de développer une application en utilisant un framework. Pourquoi utiliser un framework ? Un framework est un ensemble de structures de travail créées à partir de langages de programmation. L'utilité de l'utilisation d'un framework réside dans le fait que le développement est plus rapide et si cela est géré correctement, la sécurité est également plus importante que lorsqu'on utilise le langage seul. Notre projet consiste à créer un site de financement participatif (crowdfunding). Pour cela, nous aurons besoin de langages de programmation Web. Nous avons déjà défini le framework backend qui est ExpressJS, maintenant nous devons définir le framework frontend à utiliser.
+
+Voici une présentation de trois frameworks :
+
+Angular c'est un framework open source développé par Google, très populaire auprès des développeurs Web. Les principaux avantages d'Angular sont :
+
+- Sa structure et sa réutilisabilité : Angular structure son code avec des composants. Cela permet d'avoir un code propre et structuré, et un composant peut être réutilisé plusieurs fois.
+- Sa communauté : Angular est développé par Google et est open source. Il possède une très grande communauté et est constamment mis à jour par ses membres. Il possède également une grande quantité de documentation.
+- Prise en charge du développement mobile : Angular est compatible pour créer des applications Android et iOS.
+- Angular possède une bibliothèque de fonctionnalités qui permet aux développeurs de gagner du temps pour le développement d'application.
+
+Les inconvénients d'Angular :
+- Angular est le framework le plus lent parmi les trois présentés ici.
+- Angular est également le plus difficile à apprendre par rapport aux autres frameworks.
+- Si nous voulons migrer notre application web avec Angular d'une version à une autre, cela sera très difficile.
+
+
+React est une bibliothèque JavaScript développée par Facebook. Elle est utilisée par de grandes institutions telles que Meta, Netflix, PayPal, Twitter, etc. Ses principaux avantages sont :
+
+- Sa rapidité : React est le framework le plus rapide des trois présentés ici.
+La prise en charge du développement mobile : React propose une bibliothèque de développement pour appareils mobiles appelée React Native.
+- Sa facilité d'apprentissage : il est considéré comme le plus facile à apprendre des trois frameworks présentés ici.
+- Sa popularité : de par sa popularité, React possède une grande documentation.
+
+Les inconvénients de React :
+
+- React est une bibliothèque plutôt qu'un framework. Les développeurs doivent donc utiliser des bibliothèques tierces pour certaines fonctionnalités.
+- Sa flexibilité : trop de flexibilité peut conduire à une incohérence du code. Les développeurs doivent donc veiller à maintenir un code cohérent et propre.
+
+
+VueJS a été créé par Evan You en 2014 et fait partie des trois frameworks les plus populaires présentés ici. Ses avantages sont :
+
+- Sa courbe d'apprentissage : VueJS est considéré comme plus facile à apprendre qu'Angular. Cela représente un avantage pour les nouveaux développeurs car cela leur permet de gagner du temps dans le développement d'une application.
+- Sa légèreté : VueJS est très léger comparé aux autres frameworks.
+- Sa rapidité : moins rapide que React mais plus rapide qu'Angular.
+
+Les inconvénients de VueJS : 
+
+- comprennent une petite communauté par rapport aux deux autres frameworks présentés, ce qui peut entraîner moins d'innovations et de ressources disponibles.
+- En outre, en raison de sa relative nouveauté, VueJS manque de plugins et propose moins de fonctionnalités que les autres.
+- Enfin, sa documentation est moins complète que celle des deux autres frameworks, ce qui peut rendre l'apprentissage de VueJS plus difficile pour les développeurs débutants.
+
+Pour notre projet, nous avons choisi d'utiliser Angular comme framework frontend. Nous avons opté pour ce choix pour plusieurs raisons. Tout d'abord, la structure de code basée sur des composants est parfaitement adaptée à nos besoins. En effet, notre site de financement participatif comprendra plusieurs cases représentant les différents projets, qui seront réutilisées plusieurs fois en tant que composants.
+
+De plus, la grande communauté de développeurs travaillant avec Angular offre de nombreux avantages. Les plugins disponibles et la documentation abondante font d'Angular un outil très complet pour le développement de notre projet.
+
+Enfin, nous avons également décidé d'utiliser ExpressJS comme framework backend et MongoDB comme base de données. L'utilisation de MEAN stack, une pile de technologies comprenant MongoDB, ExpressJS, Angular et Node.js, nous permettra de synergiser ces différents outils et d'optimiser le développement de notre application web.
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 

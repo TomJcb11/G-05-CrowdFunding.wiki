@@ -79,7 +79,7 @@ avec Bootstrap.Pour faire la mise en page de notre site web on va utiliser du sc
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
 
-### notre politique UI 
+### Notre politique UI 
 
 Nous avons souhaité que l'interface du site (pas encore terminée à l'heure actuelle) soit épurée et légère. 
 
@@ -109,6 +109,6 @@ Le reste de la page du site sera composée de projets répartis sur 3-4 colonnes
     * recherche de bénévoles : oui/non
     * lorsqu'on passe la souris sur le projet un descriptif apparait .
     
-### notre politique UX
+### Notre politique UX
 
 l'idée est de faciliter l'utilisation du site pour un nouvel utilisateur par une série de fonctionnalités d'ordre pratique comme un affichage simple et clair de l'état des projets (objectif, statut,...). On veut éviter que notre utilisateur soit découragé par un site non-pratiquable.

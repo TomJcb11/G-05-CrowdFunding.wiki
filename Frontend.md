@@ -54,6 +54,15 @@ De plus, la grande communauté de développeurs travaillant avec Angular offre d
 Enfin, nous avons également décidé d'utiliser ExpressJS comme framework backend et MongoDB comme base de données. L'utilisation de MEAN stack, une pile de technologies comprenant MongoDB, ExpressJS, Angular et Node.js, nous permettra de synergiser ces différents outils et d'optimiser le développement de notre application web.
 
 ## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+Pour la mise en page de notre site web, nous allons utiliser du SCSS. 
+Il y a plusieurs raisons d'utiliser ce langage de mise en page. 
+Tout d'abord, l'un des langages de mise en page que peut gérer Angular est le SCSS, 
+ainsi que d'autres styles de CSS. Ensuite, le SCSS nous permet de coder plus proprement 
+que le CSS seul, ce qui permet d'avoir un code encore plus structuré. Bien qu'il existe 
+une librairie de mise en page qui utilise du CSS appelée Bootstrap, nous ne l'utiliserons 
+pas dans la conception de notre projet. Bien que les librairies qu'elle propose soient très 
+esthétiques et nous permettent de gagner du temps, nous pouvons vite nous trouver limités 
+avec Bootstrap.Pour faire la mise en page de notre site web on va utiliser du scss.
 
 ## 3. Organisation du code
 
@@ -100,7 +109,6 @@ Le reste de la page du site sera composée de projets répartis sur 3-4 colonnes
     * recherche de bénévoles : oui/non
     * lorsqu'on passe la souris sur le projet un descriptif apparait .
     
-
 ### notre politique UX
 
 l'idée est de faciliter l'utilisation du site pour un nouvel utilisateur par une série de fonctionnalités d'ordre pratique comme un affichage simple et clair de l'état des projets (objectif, statut,...). On veut éviter que notre utilisateur soit découragé par un site non-pratiquable.

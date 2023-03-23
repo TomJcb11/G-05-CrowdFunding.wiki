@@ -61,7 +61,8 @@ Enfin, nous avons également décidé d'utiliser ExpressJS comme framework backe
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+<img width="1413" alt="Screenshot 2023-03-22 at 23 53 33" src="https://user-images.githubusercontent.com/113931682/227145466-96085bd8-b9eb-44b4-a370-4729c4f3ed68.png">
+
 
 5.  Fonctionnement
 

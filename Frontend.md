@@ -72,5 +72,33 @@ Enfin, nous avons également décidé d'utiliser ExpressJS comme framework backe
 
 ### notre politique UI 
 
-Nous avons souhaité que 
+Nous avons souhaité que l'interface du site (pas encore terminée à l'heure actuelle) soit épurée et légère. 
 
+L'interfce est composée de plusieurs widget principaux que nous allons décrire sommairement ici:
+
+* Navbar 
+
+    * Le bouton HOME (avec le logo du site) qui vous ramène à la page d'acceuil du site.
+    * Un menu contextuel (de type ascenseur) composé des intitulés suivants: 
+
+        * Mon profil
+        * Mes projets
+        * Les projets auquels je participe
+        * Connexion/déconnection 
+    * Une searchbar pour chercher un projet de façon précise
+    * Un menu contextuel composé des intitulés suivants: 
+      
+        * Les projets en tendances (projets actif avec bcp de followers)
+        * un bouton qui ramène sur une page avec la liste des différents ODD 
+* Project box
+
+Le reste de la page du site sera composée de projets répartis sur 3-4 colonnes dépendant de la taille de l'écran, ces box présenteront les éléments suivants: 
+    * Une image de contexte pour le projet
+    * Le titre du projet
+    * L'objectif de la collecte
+    * Le statut du projet (une pastille de couleur pour l'état du projet) 
+    * recherche de bénévoles : oui ou non
+    * lorsqu'on passe la souris sur le projet un descriptif apparait .
+    
+
+### notre politique UX

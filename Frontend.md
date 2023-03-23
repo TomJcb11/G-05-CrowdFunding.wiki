@@ -97,8 +97,10 @@ Le reste de la page du site sera composée de projets répartis sur 3-4 colonnes
     * Le titre du projet
     * L'objectif de la collecte
     * Le statut du projet (une pastille de couleur pour l'état du projet) 
-    * recherche de bénévoles : oui ou non
+    * recherche de bénévoles : oui/non
     * lorsqu'on passe la souris sur le projet un descriptif apparait .
     
 
 ### notre politique UX
+
+l'idée est de faciliter l'utilisation du site pour un nouvel utilisateur par une série de fonctionnalités d'ordre pratique comme un affichage simple et clair de l'état des projets (objectif, statut,...). On veut éviter que notre utilisateur soit découragé par un site non-pratiquable.

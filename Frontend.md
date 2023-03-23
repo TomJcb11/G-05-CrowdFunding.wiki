@@ -16,7 +16,7 @@ Angular c'est un framework open source développé par Google, très populaire a
 - Prise en charge du développement mobile : Angular est compatible pour créer des applications Android et iOS.
 - Angular possède une bibliothèque de fonctionnalités qui permet aux développeurs de gagner du temps pour le développement d'application.
 
-Les inconvénients d'Angular :
+### Les inconvénients d'Angular :
 - Angular est le framework le plus lent parmi les trois présentés ici.
 - Angular est également le plus difficile à apprendre par rapport aux autres frameworks.
 - Si nous voulons migrer notre application web avec Angular d'une version à une autre, cela sera très difficile.
@@ -29,7 +29,7 @@ La prise en charge du développement mobile : React propose une bibliothèque de
 - Sa facilité d'apprentissage : il est considéré comme le plus facile à apprendre des trois frameworks présentés ici.
 - Sa popularité : de par sa popularité, React possède une grande documentation.
 
-Les inconvénients de React :
+### Les inconvénients de React :
 
 - React est une bibliothèque plutôt qu'un framework. Les développeurs doivent donc utiliser des bibliothèques tierces pour certaines fonctionnalités.
 - Sa flexibilité : trop de flexibilité peut conduire à une incohérence du code. Les développeurs doivent donc veiller à maintenir un code cohérent et propre.
@@ -41,7 +41,7 @@ VueJS a été créé par Evan You en 2014 et fait partie des trois frameworks le
 - Sa légèreté : VueJS est très léger comparé aux autres frameworks.
 - Sa rapidité : moins rapide que React mais plus rapide qu'Angular.
 
-Les inconvénients de VueJS : 
+### Les inconvénients de VueJS : 
 
 - comprennent une petite communauté par rapport aux deux autres frameworks présentés, ce qui peut entraîner moins d'innovations et de ressources disponibles.
 - En outre, en raison de sa relative nouveauté, VueJS manque de plugins et propose moins de fonctionnalités que les autres.
@@ -53,17 +53,24 @@ De plus, la grande communauté de développeurs travaillant avec Angular offre d
 
 Enfin, nous avons également décidé d'utiliser ExpressJS comme framework backend et MongoDB comme base de données. L'utilisation de MEAN stack, une pile de technologies comprenant MongoDB, ExpressJS, Angular et Node.js, nous permettra de synergiser ces différents outils et d'optimiser le développement de notre application web.
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+## 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-3. Organisation du code
+## 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-4. Apparence
+<img width="169" alt="Screenshot 2023-03-23 at 09 32 44" src="https://user-images.githubusercontent.com/113931682/227146736-6578dfae-f7ff-4052-85da-05732a21ba6a.png">
+
+## 4. Apparence
 
 <img width="1413" alt="Screenshot 2023-03-22 at 23 53 33" src="https://user-images.githubusercontent.com/113931682/227145466-96085bd8-b9eb-44b4-a370-4729c4f3ed68.png">
 
 
-5.  Fonctionnement
+## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+
+### notre politique UI 
+
+Nous avons souhaité que 
+

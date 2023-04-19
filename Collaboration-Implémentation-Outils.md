@@ -21,6 +21,9 @@ Pour la gestion du temps notre équipe à choisi l'application Clockify, car il 
 notre [Clockify](https://app.clockify.me/tracker)
 
 ## Outils de communication et de partage
+Pour les outils de communications, nous avons choisi principalement DISCORD pour sa grande popularité (nous étions certains que chaque personne avait un compte), il est facile d'utilisation grâce à son interface utilisateur très interactive, ses fonctionnalités très polyvalente
+(création de salon vocaux ou textuelles, partages de fichiers) il nous permet donc d'envoyer des photos, des fichiers et les liens utiles dont nous avons besoin. 
+Pour tout ce qui est partagé et travaille partagé, nous avons utilisé GitHub pour sa grande facilité de partage de dossier, il nous permet de modifier chacun de son côté sans avoir à nous concerter. Il permet aussi de faire des appels de groupe et de partager nos écrans afin que tout le monde puissent voir l'avancement donc facilite l'entraide entre coéquipier.
 
 ## Outils de développement
 

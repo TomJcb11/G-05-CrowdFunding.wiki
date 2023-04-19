@@ -15,7 +15,7 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 ## Gestionnaire de tâches
 Le groupe utilise principalement [Trello](https://trello.com/w/projetdev63) pour gérer ses tâches. Sur le Trello, nous pouvons retrouver les US et quelle personne se charge de la produire. De plus, nous avons des fiches liées aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.
 Nous avons plusieurs types de fiches :
-* les fiches **To Do**:
+* les fiches **To Do**:<br>
     les choses qui sont encore à faire 
 * les fiches **Doing**:<br>
     les choses que nous avons commencées et dont nous sommes en cours de réalisation

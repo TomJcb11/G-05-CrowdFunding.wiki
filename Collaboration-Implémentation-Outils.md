@@ -13,7 +13,7 @@ l'Ambiance est bonne, mais on a du carry Alex.
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 ## Gestionnaire de tâches
-Le groupe utilise principalement [Trello](https://trello.com/w/projetdev63) pour gérer ses tâches. Sur le Trello, nous pouvons retrouver les US et quelle personne se charge de la produire. De plus, nous avons des fiches liées aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.
+Le groupe utilise principalement [Trello](https://trello.com/b/bsMM6HTV/us) pour gérer ses tâches. Sur le Trello, nous pouvons retrouver les US et quelle personne se charge de la produire. De plus, nous avons des fiches liées aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.
 Nous avons plusieurs types de fiches :
 * les fiches **To Do**:<br>
     les choses qui sont encore à faire 

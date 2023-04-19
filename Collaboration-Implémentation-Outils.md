@@ -17,6 +17,8 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
 ## Gestionnaire de temps
+Pour la gestion du temps notre équipe à choisi l'application Clockify, car il nous apporte une gestion du temps détailler, il permet des données précises sur les performances de l'équipe l'avancement de chaque utilisateur et son développement. Il nous permet grâce à c'est graphiques mettre le point sur les zone ou l'équipe est en retard ou voir l'avancement même d'une taches données. Très facile d'utilisation et à une extension sur google chrome qui permet la prise en main et le démarrage du temps plus rapide.
+notre Clockify : https://app.clockify.me/tracker
 
 ## Outils de communication et de partage
 

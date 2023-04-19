@@ -13,12 +13,12 @@ l'Ambiance est bonne, mais on a du carry Alex.
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 ## Gestionnaire de tâches
-
+Le group utilise principalement [Trello](https://trello.com/w/projetdev63) pour gérer ses tâches. Sur le Trello nous pouvons retrouver les US et quelle personne se charge de la produire. De plus nous avons des fiches lier aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
 ## Gestionnaire de temps
 Pour la gestion du temps notre équipe à choisi l'application Clockify, car il nous apporte une gestion du temps détailler, il permet des données précises sur les performances de l'équipe l'avancement de chaque utilisateur et son développement. Il nous permet grâce à c'est graphiques mettre le point sur les zone ou l'équipe est en retard ou voir l'avancement même d'une taches données. Très facile d'utilisation et à une extension sur google chrome qui permet la prise en main et le démarrage du temps plus rapide.
-notre Clockify : https://app.clockify.me/tracker
+notre [Clockify](https://app.clockify.me/tracker)
 
 ## Outils de communication et de partage
 

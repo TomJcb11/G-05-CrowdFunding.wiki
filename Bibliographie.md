@@ -8,6 +8,6 @@
 ## Base de donnée SQL
 1. _testgorilla_, [SQL vs NOSQL](https://www.testgorilla.com/blog/sql-vs-nosql/?utm_term=&utm_campaign=Performance+Max+%7C+Premium+Old&utm_source=google&utm_medium=cpc&hsa_acc=4932434860&hsa_cam=14324002500&hsa_grp=&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwov6hBhBsEiwAvrvN6HdHf_CRkO35ghO138e_y8P9X3q58n5wrUDGRNw1heT1-qjYO6HBoBoC_zQQAvD_BwE) . (consulté le 10/3/23)
 ## API
-1. _redhat_, [what's an API ?](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces)
+1. _redhat_, [what's an API ?](https://www.redhat.com/en/topics/api/what-are-application-programming-interfaces) . (consulté régulièrement)
 ## Autres
 1. _OpenAI_, <a href="https://chat.openai.com">ChatGPT</a>, [En ligne], Mar 23 Version. (consulté régulièrement)

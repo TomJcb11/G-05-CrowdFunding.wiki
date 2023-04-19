@@ -139,6 +139,18 @@ En tant qu’administrateur de mon projet, je voudrais pouvoir modifier mon prop
 * [lien vers la description de la US](https://url_to_fill)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
+*En tant qu'utilisateur je souhaite pouvoir accéder à un chat global pour pouvoir discuter avec d'autres utilisateur et pouvoir avoir des idées pour crée mon propre projet, ensuite j'aimerais aussi pouvoir contacté en privé un créateur de projet en directe.
+
+- Description de la page :
+Dans la partie haute (nav barre) on retrouver un bouton chat qui nous permet d'ouvrir une pages différente qui nous envoi vers la messagerie instantané, avec un historique des messages envoyer. Il peut aussi voir les pseudos des personnes qui ont écrit dans la concertation afin de ne pas être perdu dans la lecture  
+![Proto](https://user-images.githubusercontent.com/64018946/233186423-8323b0c7-493f-4761-a309-d6b4af1c3239.PNG)
+![image](https://user-images.githubusercontent.com/64018946/233189355-3ecdae2a-ad3f-4bf2-994d-3b6ad8a6a096.png)
+
+Dans la secondes pages l'utilisateur click sur un logo de message pour pouvoir communiqué avec le responsable de l'événement pour avoir plus de détail. 
+![image](https://user-images.githubusercontent.com/64018946/233189613-7ab1eff1-9ddc-4a5c-90c6-6f3f1bfc2292.png)
+
+
+
 ### 2. Présentation de la US individuelle
 
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill)

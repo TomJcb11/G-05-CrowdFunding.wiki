@@ -33,7 +33,22 @@ Pour tout ce qui est partagé et travaille partagé, nous avons utilisé GitHub 
 
 ## Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Pour ce projet, toute notre équipe utilise Visual Studio Code comme principal outil. Les raisons sont multiples :
+Open source : il est totalement gratuit.
+Il offre une grande variété de thèmes et d'extensions pour répondre à nos besoins. De plus, on peut le personnaliser.
+Il est multiplateforme, ce qui signifie que si une personne utilise MAC OS ou LINUX, cela n'aura aucun impact sur le projet.
+La productivité : grâce à des fonctionnalités telles que la coloration syntaxique, l'autocomplétion, la navigation de code, la gestion de version intégrée et le débogage, nous sommes en mesure de travailler plus efficacement.
+Intégration avec d'autres outils : Visual Studio Code s'intègre bien avec d'autres outils de développement tels que Git, GitHub, etc. Cela nous permet de travailler plus facilement et plus efficacement.
+
+Ensuite, nous utilisons GitHub Copilot pour ces raisons :
+La rapidité : il génère des lignes de code avec précision, ce qui nous permet de gagner du temps.
+La productivité : en nous aidant à coder, cela nous permet d'avancer plus rapidement dans notre travail.
+
+Enfin, nous utilisons ChatGPT pour ces raisons :
+Les réponses rapides et précises.
+La disponibilité : cette IA nous permet de poser des questions à tout moment, 24h/24.
+La polyvalence : ChatGPT peut répondre à une grande variété de questions sur des sujets tels que les sciences, la technologie et bien d'autres.
+Tout en nous montrant le chemin à suivre pour arriver à notre but, ChatGPT nous permet également d'apprendre car il nous explique tout de A à Z dans un langage très simple.
 
 ## Autres outils
 

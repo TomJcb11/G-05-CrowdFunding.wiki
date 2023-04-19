@@ -2,15 +2,11 @@
 
 L'équipe se tient en contact via des outils tels que Teams et Discord, et a mit en place des débriefing pré et post coaching. Les séances de travail sont essentiellement réalisées en appel, afin que chacun connaisse ses tâches et puisse communiquer ses avancées sur le projet.
 
-# Ambiance dans le groupe
-
-l'Ambiance est bonne, mais on a du carry Alex. 
-
 # Outils utilisés
 
 ## Git 
-
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
+Nous utilisont Git a laide de Github et de Github Desktop pour l'avancement du code. Chaque personne a sa propre branche au sein du projet et quand nous avons fini nos test et que tout fonctionne, on pourra merge notre branche a la branche main.
+> _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 ## Gestionnaire de tâches
 Le groupe utilise principalement [Trello](https://trello.com/b/bsMM6HTV/us) pour gérer ses tâches. Sur le Trello, nous pouvons retrouver les US et quelle personne se charge de la produire. De plus, nous avons des fiches liées aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.

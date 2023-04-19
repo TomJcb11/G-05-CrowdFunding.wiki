@@ -19,3 +19,262 @@
 - L'API respecte globalement les principes REST
 - Le groupe peut présenter un exemple fonctionnel de endpoint de l'API (par ex. avec curl).  Tous les étudiants peuvent en expliquer le fonctionnement.  
 - Le groupe utilise un outil adéquat dédié pour tester son API lors du développement]
+
+---
+
+# Conception de l'api : 
+
+## Ressources exposées : 
+
+
+Les ressources get : 
+
+* Les informations des utilisateurs.
+* Les informations d'un utilisateur.
+* Les projets existant.
+* Les informations d'un projet.
+* Les messages d'un projet.
+* Les informations d'un message.
+
+
+Les ressources post : 
+
+* Créer un utilisateur.
+* Créer un projet.
+* Créer un message.
+
+
+Les ressources put : 
+
+* Modifier un utilisateur.
+* Modifier un projet.
+* Modifier un message.
+
+
+Les ressources delete : 
+
+* Supprimer un utilisateur.
+* Supprimer un projet.
+* Supprimer un message.
+
+choix de nommage :
+*     /api/users 
+*     /api/users/:id
+*     /api/projects
+*     /api/projects/:id
+*     /api/projects/:id/messages
+*     /api/projects/:id/messages/:id
+
+
+technologie utilisées :
+
+* nodejs
+* express
+* postgresql
+* sequelize
+
+## Description des ressources : 
+
+
+les ressources get :
+
+*     /api/users : retourne la liste des utilisateurs.
+*     /api/users/:id : retourne les informations d'un utilisateur.
+*     /api/projects : retourne la liste des projets.
+*     /api/projects/:id : retourne les informations d'un projet.
+*     /api/projects/:id/messages : retourne la liste des messages d'un projet.
+*     /api/projects/:id/messages/:id : retourne les informations d'un message.
+
+
+les ressources post :
+
+*     /api/users : créer un utilisateur.
+*     /api/projects : créer un projet.
+*     /api/projects/:id/messages : créer un message.
+
+
+les ressources put :
+
+*     /api/users/:id : modifier un utilisateur.
+*     /api/projects/:id : modifier un projet.
+*     /api/projects/:id/messages/:id : modifier un message.
+
+
+les ressources delete :
+
+*      /api/users/:id : supprimer un utilisateur.
+*      /api/projects/:id : supprimer un projet.
+*      /api/projects/:id/messages/:id : supprimer un message.
+
+
+## Exemple de requêtes : 
+
+requêtes pour recevoir les données des utilisateurs : 
+
+```
+this.http.get('http://localhost:8080/api/users')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+requêtes pour recevoir les données d'un utilisateur :
+
+```
+this.http.get('http://localhost:8080/api/users/1')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+requêtes pour recevoir les données des projets :
+
+```
+this.http.get('http://localhost:8080/api/projects')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+requêtes pour recevoir les données d'un projet :
+
+```
+this.http.get('http://localhost:8080/api/projects/1')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+requêtes pour recevoir les données des messages d'un projet :
+ 
+```
+this.http.get('http://localhost:8080/api/projects/1/messages')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+requêtes pour recevoir les données d'un message d'un projet :
+
+```
+this.http.get('http://localhost:8080/api/projects/1/messages/1')
+    .subscribe((data) => {
+        console.log(data);
+    });
+```
+
+
+## Exemple de réponse des requêtes : 
+
+données des utilisateur :
+
+```
+{
+    "users": [
+        {
+            "id": 1,
+            "firstname": "John",
+            "lastname": "Doe",
+            "email": "JohnDoe@example.com',
+            "password": "123456"
+        },
+        {
+            "id": 2,
+            "firstname": "Jane",
+            "lastname": "Doe",
+            "email": "JaneDoe@example.com',
+            "password": "123456"
+        }
+    ]
+}
+```
+
+
+données d'un utilisateur : 
+
+```
+{
+    "user": {
+        "id": 1,
+        "firstname": "John",
+        "lastname": "Doe",
+        "email": "JohnDoe@example.com',
+        "password": "123456"
+    }
+} 
+```
+
+
+données des projets : 
+
+```
+{
+    "projects": [
+        {
+            "id": 1,
+            "title": "Project 1",
+            "description": "Description of project 1",
+            "goal": 1000,
+            "current": 0,
+            "userId": 1
+        },
+        {
+            "id": 2,
+            "title": "Project 2",
+            "description": "Description of project 2",
+            "goal": 1000,
+            "current": 0,
+            "userId": 1
+        }
+    ] 
+} 
+```
+
+
+données d'un projet : 
+
+```
+{ 
+    "project": { 
+        "id": 1, 
+        "title": "Project 1", 
+        "description": "Description of project 1", 
+        "goal": 1000, 
+        "current": 0, 
+        "userId": 1 
+    } 
+} 
+```
+
+
+données des messages d'un projet : 
+
+```
+{
+    "messages": [
+        { 
+            "id": 1, 
+            "content": "Message 1", 
+            "projectId": 1
+        },
+        {
+            "id": 2, 
+            "content": "Message 2",
+            "projectId": 1
+        }
+    ]
+}
+```
+
+
+données d'un message d'un projet : 
+
+```
+{
+    "message": {
+        "id": 1,
+        "content": "Message 1",
+        "projectId": 1
+    }
+}
+```

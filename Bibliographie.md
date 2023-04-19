@@ -1,11 +1,11 @@
 [Liste des ressources consultées/utilisées dans le cadre de ce projet]
 
-# Angular
+## Angular
 
-# NodeJS
+## NodeJS
 
-# Base de donnée SQL
+## Base de donnée SQL
 
-# API
+## API
 
-# Autres
+## Autres

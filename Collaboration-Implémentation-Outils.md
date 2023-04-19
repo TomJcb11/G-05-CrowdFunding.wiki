@@ -5,7 +5,7 @@ L'équipe se tient en contact via des outils tels que Teams et Discord, et a mit
 # Outils utilisés
 
 ## Git 
-Nous utilisons Git à laide de [GitHub](https://github.com/TomJcb11/G-05-CrowdFunding) et de GitHub Desktop pour l'avancement du code. Chaque personne a sa propre branche au sein du projet et quand nous avons fini nos tests et que tout fonctionne, on pourra merge notre branche à la branche main.
+Nous utilisons Git à laide de [GitHub](https://github.com/TomJcb11/G-05-CrowdFunding) et de GitHub Desktop pour l'avancement du code. Chaque personne a sa propre branche au sein du projet et quand nous avons fini nos tests et que tout fonctionne, nous pouvons merger notre branche à la branche main.
 > _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 ## Gestionnaire de tâches

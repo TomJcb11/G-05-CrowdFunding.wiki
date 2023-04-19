@@ -24,7 +24,7 @@ Il s'agit d'une plateforme de récolte de fond type Crowdfunding pour des projet
 
 ## Organisation du groupe
 
-L'équipe se tient en contact via des outils tels que Teams et Discord, et a mit en place des débriefing pré et post coaching. Les séances de travail sont essentiellement réalisées en appel, afin que chacun connaisse ses tâches et puisse communiquer ses avancées sur le porjet.
+L'équipe se tient en contact via des outils tels que Teams et Discord, et a mit en place des débriefing pré et post coaching. Les séances de travail sont essentiellement réalisées en appel, afin que chacun connaisse ses tâches et puisse communiquer ses avancées sur le projet.
 
 ## Site du projet
 

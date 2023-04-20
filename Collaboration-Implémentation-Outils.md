@@ -60,4 +60,4 @@ Les conventions utiliser pour notre code sont:
 * Tout les noms de variables seront écris en Anglais 
 * Tout les commentaires seront écris en Français 
 * Indentation obligatoire
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+> _[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_

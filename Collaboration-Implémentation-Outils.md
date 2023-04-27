@@ -55,9 +55,28 @@ Nous utilisons également ChatGPT pour ces raisons :
 
 
 # Qualité du code
-Le linter utiliser est le linter de base de VS Code.
-Les conventions utiliser pour notre code sont:
-* Tout les noms de variables seront écris en Anglais 
-* Tout les commentaires seront écris en Français 
-* Indentation obligatoire
+
+Pour la s'assurer de la qualité de notre code on a configurer un linter. Le linter utilisé pour notre projet est eslint, 2 configuration différente on été utiliser une pour le backend et une pour le frontend.
+
+Voici la configuration du backend : 
+
+Sur eslint : 
+- Indentation avec tabulation
+- Les strings sont en double guillemets
+- Toujours point virgule à la fin
+
+Convenue par le groupe : 
+- Le code sera en anglais (variable, fonctions, etc...)
+- Commenter en anglais également
+- Chaque fonction devra être commenter
+
+Voici la configuration du frontend : 
+
+Sur eslint : 
+- Indentation avec 4 espaces
+- Les strings sont en simple guillemets
+- Toujours point virgule à la fin
+
+Pour ce qui est du reste le groupe a convenues les conventions que le backend.
+
 > _[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_

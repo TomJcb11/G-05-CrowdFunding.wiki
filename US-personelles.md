@@ -129,8 +129,6 @@ Toutes les information de l'utilisateur son stocké sur la db, le site récupèr
 #### 1. Visualiser mes projets
 En tant qu'utilisateur de la plateforme, je voudrais pouvoir avoir une vue d'ensemble des mes projets, afin de pouvoir gérer mes différents projets
 ![my_projects](https://user-images.githubusercontent.com/91597965/223739510-1e90fd70-7bb6-4861-9e0a-5f44b3d386f5.jpg)
-#### 2.	Créer son propre projet
-En tant qu’utilisateur de la plateforme, je voudrais pouvoir créer mon propre projet (et en devenir l’administrateur), afin de lui permettre de récolter des fonds ou de rencontrer des bénévoles
 #### 3. Modifier son propre projet 
 En tant qu’administrateur de mon projet, je voudrais pouvoir modifier mon propre projet, afin de pouvoir mettre le mettre a jour sur d'éventuelle nouvelles d'avancement du projet 
 

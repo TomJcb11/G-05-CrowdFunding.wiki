@@ -52,20 +52,11 @@ En tant qu'utilisateur du site je veux pouvoir visualiser depuis la page d'acceu
 
 En tant qu'utilisateur du site, je veux pouvoir visualiser depuis la page d'accueil toutes les informations significatives afin de pouvoir naviguer dans le contenu du site. Toutefois, ce dernier doit rester épuré et simple.
 
-Le logo présent sur toute les page du site et qui si on le clique nous ramène sur l'acceuil du site.
+L'interface présente une barre de navigation comprenant un logo servant de bouton d'accueil, un lien vers la section "Mes Projets" permettant d'afficher nos propres projets, ainsi qu'un menu offrant les options "Profil", "Paramètres" et "Connexion".
 
-Un bouton intitulé "Mes Projets" et qui nous redirige vers la page mes Projets.
-Un Bouton profil sui nous redirige vers un récapitulatif de vos informations classiques dans une section profil.
-Une NavBar.
-Les différents Tag (sous forme de boutons qui feront des requètes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de dévellopement durable de l'ONU (Pauvreté, Famine, ...) afin d'afficher les projet appropriés.
+Une liste de tags est mise en place, regroupant les 17 objectifs de développement durable de l'ONU, afin de filtrer les projets affichés en fonction de leur pertinence.
 
-On voit le nom de ce projet ainsi que la somme objectif à récolter et son état (vert en cours / rouge fermé car accompli et gris fermé car pas assez actif). De plus, lorsqu'on place la souris ou que l'on clique sur un projet, on peut voir sa description, un petit texte récapitulant la nature du projet.
-
-Ma vision de la chose à changé par rapport au prototype, ce qui est normal. Ma version finale est composée d'une barre de navigation (navbar) dans laquelle on retrouve le logo du site (bouton home), un lien vers les projets de l'utilisateur, un menu déroulant qui apparaît lorsqu'on le survole avec la souris et qui contient le profil, les paramètres et le login. J'ai préféré enlever la searchbar qui n'avait pas de réelle utilité ici. J'ai ajouté un système de filtre sur l'ODD du projet. Par défaut, tous les projets apparaissent sur la page. Leur nombre par ligne dépend de la largeur de la page. Toutes les infos globales sont reprises (nom, statut, si on cherche des bénévoles, l'objectif et l'état de la récolte avec une barre de progression).
-
-On voit tout de suite les projets qui cherchent des bénévoles car ils possèdent une silhouette de travailleur.
-
-L'état des projets est aussi affiché (un cadenas si le projet est terminé, un "v" vert s'il est en cours et un "x" rouge s'il a été suspendu). Le cadre du projet revêt aussi la couleur de l'état du projet.
+Les projets sont présentés avec les éléments suivants : le nom du projet, l'objectif de collecte de fonds ainsi que l'état de la récolte, le statut du projet et une représentation visuelle correspondant à un cadenas pour les projets terminés, un "V" vert pour ceux en cours et une croix rouge pour ceux ne pouvant être poursuivis. De plus, la présence d'une silhouette indique si le projet est à la recherche de bénévoles.
 
 
 ![UStom1](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/99f4f64f-3e97-4c97-a092-cfabb771b9ca)

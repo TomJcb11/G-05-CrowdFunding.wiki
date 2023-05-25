@@ -89,7 +89,48 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 
 
 
-## Etudiant 2
+## Etudiant 2 Alex Apostolidis
+
+### Création de projet
+
+#### Les tests unitaires
+
+Création de projet avec un envoie d'objet à l'api : 
+
+- Technologie : Jasmine
+- Objectif : Vérifié si des entrées valides on été rentré si elles sont envoyées à l'api
+- Raison : Que un utilisateurs puisse crée un projet
+- Entrée : nom du projet (string), description du projet (string), objectif à atteindre du projet (integer), date de fin du projet (date), photo du projet (suite d'octet)
+- Sortie attendue : nom du projet (string), créateur du projet (integer) --> auto complété, description du projet (string), status_projet (integer) --> auto complété, objectif à atteindre du projet (integer), photo du projet (suite d'octet), date de fin du projet (date)
+
+Dans ce test des informations sont auto complété car ce sera des valeurs que l'utilisateur ne doit pas entrée.
+
+Création de projet avec un mauvais envoie d'objet à l'api : 
+
+- Technologie : Jasmine 
+- Objectif : Vérifié que l'objet n'est pas envoyé à l'api si les entrées ne sont pas valides
+- Raison : Avoir une base de données cohérente et structurée afin que le reste du site ne crash pas
+- Entrée : nom du projet (undefined), description du projet (string), objectif à atteindre du projet (integer), date de fin du projet (date), photo du projet (suite d'octet)
+- Sortie attendue : Throw Error ('Missing fields')
+
+#### Les test d'intégration 
+
+Connexion au site avec un envoie d'objet à l'api : 
+
+- Technologie : Jasmine
+- Objectif : Vérifié que l'utilisateur puisse se connecter correctement au site et qu'un jwt est stocké dans les cookies et son id
+- Raison : Afin que l'utilisateur puisse utilisé correctement le site web
+- Entrée : email (string), password (string)
+- Sortie attendue : stockage du jwt dans les cookie et l'id également, redirection vers la home page
+
+Laisse un champ vide dans le formulaire : 
+
+- Technologie : Jasmine
+- Objectif : Vérifié que le site web ne laisse pas l'utilisateur laisser des champs vides
+- Raison : Gardée une base de données structurée et cohérente afin de ne pas faire crash le reste du site
+- Entrée : email (vide), password (string)
+- Sortie attendue : vérifie si la classe ng-invalide est présente sur le champ si oui envoie true
+
 
 ## Etudiant 3
 

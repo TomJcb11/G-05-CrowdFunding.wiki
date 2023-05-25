@@ -48,6 +48,24 @@ En tant qu'utilisateur du site je veux pouvoir visualiser depuis la page d'acceu
 * 3 cadres par ligne  représentant chacun un projet. On voit le nom de ce projet ainsi que la somme objectifà récolter et son état( vert en cours/ rouge fermé car accomplit et gris fermé car pas assez actif. Deplus lorsqu'on place la souris ou que l'on clique sur un projet on peut voir sa descriptin un petit texte récapitulant la nature du projet. 
 
 ![Capture](https://user-images.githubusercontent.com/113931682/223861854-6a4eb2e3-028f-43d2-a355-831287e0a99d.PNG)
+### 2. Bilan final de l'US
+
+En tant qu'utilisateur du site, je veux pouvoir visualiser depuis la page d'accueil toutes les informations significatives afin de pouvoir naviguer dans le contenu du site. Toutefois, ce dernier doit rester épuré et simple.
+
+Le logo présent sur toute les page du site et qui si on le clique nous ramène sur l'acceuil du site.
+
+Un bouton intitulé "Mes Projets" et qui nous redirige vers la page mes Projets.
+Un Bouton profil sui nous redirige vers un récapitulatif de vos informations classiques dans une section profil.
+Une NavBar.
+Les différents Tag (sous forme de boutons qui feront des requètes sur la db avec le filtre marqué sur le bouton) des Projets récupéré des 17 objectif de dévellopement durable de l'ONU (Pauvreté, Famine, ...) afin d'afficher les projet appropriés.
+
+On voit le nom de ce projet ainsi que la somme objectif à récolter et son état (vert en cours / rouge fermé car accompli et gris fermé car pas assez actif). De plus, lorsqu'on place la souris ou que l'on clique sur un projet, on peut voir sa description, un petit texte récapitulant la nature du projet.
+
+Ma vision de la chose à changé par rapport au prototype, ce qui est normal. Ma version finale est composée d'une barre de navigation (navbar) dans laquelle on retrouve le logo du site (bouton home), un lien vers les projets de l'utilisateur, un menu déroulant qui apparaît lorsqu'on le survole avec la souris et qui contient le profil, les paramètres et le login. J'ai préféré enlever la searchbar qui n'avait pas de réelle utilité ici. J'ai ajouté un système de filtre sur l'ODD du projet. Par défaut, tous les projets apparaissent sur la page. Leur nombre par ligne dépend de la largeur de la page. Toutes les infos globales sont reprises (nom, statut, si on cherche des bénévoles, l'objectif et l'état de la récolte avec une barre de progression).
+
+On voit tout de suite les projets qui cherchent des bénévoles car ils possèdent une silhouette de travailleur.
+
+L'état des projets est aussi affiché (un cadenas si le projet est terminé, un "v" vert s'il est en cours et un "x" rouge s'il a été suspendu). Le cadre du projet revêt aussi la couleur de l'état du projet.
 
 
 ## US perso étudiant 2 [Delaunois Louis]

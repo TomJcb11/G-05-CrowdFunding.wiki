@@ -37,41 +37,56 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-**Test: Création du navbar**
+### Jasmine Testing - Unit and Integration Tests
 
-- Ce qu'on teste: On vérifie si le composant du navbar est créé avec succès.
-- Pourquoi on le teste: On s'assure que le composant du navbar est créé correctement sans erreurs.
-- Type de test: Test unitaire.
+#### Test 1: should create the navbar
+- Technology: Jasmine
+- Objective: Vérifie si le composant Navbar a été créé avec succès.
+- Raison: S'assurer que le composant est initialisé correctement.
+- Type de test: Test unitaire
+- Entrée: -
+- Sortie attendue: Le composant Navbar existe.
 
-**Test: Rendu du composant home**
+#### Test 2: should render the home component
+- Technology: Jasmine
+- Objective: Vérifie si le composant Home est rendu dans le Navbar.
+- Raison: Vérifier que le composant Home est inclus correctement dans le Navbar.
+- Type de test: Test unitaire
+- Entrée: -
+- Sortie attendue: Le composant Home est rendu dans le Navbar.
 
-- Ce qu'on teste: On vérifie si le composant home est rendu dans le navbar.
-- Pourquoi on le teste: On s'assure que le composant home est correctement intégré dans le navbar.
-- Type de test: Test unitaire.
+#### Test 3: should navigate to "/my-project" when "Mes Projets" link is clicked
+- Technology: Jasmine
+- Objective: Vérifie si la navigation vers "/my-project" est déclenchée lors du clic sur le lien "Mes Projets".
+- Raison: S'assurer que la navigation se produit correctement lorsque le lien est cliqué.
+- Type de test: Test unitaire
+- Entrée: Clic sur le lien "Mes Projets"
+- Sortie attendue: La navigation vers "/my-project" est déclenchée.
 
-**Test: Navigation vers "/my-project" lors du clic sur le lien "Mes Projets"**
+#### Test 4: should render the dropdown component
+- Technology: Jasmine
+- Objective: Vérifie si le composant Dropdown est rendu dans le Navbar.
+- Raison: Vérifier que le composant Dropdown est inclus correctement dans le Navbar.
+- Type de test: Test unitaire
+- Entrée: -
+- Sortie attendue: Le composant Dropdown est rendu dans le Navbar.
 
-- Ce qu'on teste: On vérifie si la navigation vers "/my-project" se déclenche lorsque le lien "Mes Projets" est cliqué.
-- Pourquoi on le teste: On vérifie que la navigation se produit comme prévu lorsqu'on clique sur le lien spécifique.
-- Type de test: Test unitaire.
+#### Test 5: should show the dropdown options on mouse enter
+- Technology: Jasmine
+- Objective: Vérifie si les options du dropdown sont affichées lors du survol de la souris.
+- Raison: Vérifier que les options du dropdown sont visibles lorsqu'on survole le menu.
+- Type de test: Test d'intégration
+- Entrée: Événement de survol de la souris (mouseenter)
+- Sortie attendue: Les options du dropdown sont affichées.
 
-**Test: Rendu du composant dropdown**
+#### Test 6: should hide the dropdown options on mouse leave
+- Technology: Jasmine
+- Objective: Vérifie si les options du dropdown sont masquées lorsqu'on quitte le survol de la souris.
+- Raison: S'assurer que les options du dropdown sont cachées lorsque l'utilisateur quitte le survol du menu.
+- Type de test: Test d'intégration
+- Entrée: Événement de quitter le survol de la souris (mouseleave)
+- Sortie attendue: Les options du dropdown sont masquées.
 
-- Ce qu'on teste: On vérifie si le composant dropdown est rendu dans le navbar.
-- Pourquoi on le teste: On s'assure que le composant dropdown est correctement intégré dans le navbar.
-- Type de test: Test unitaire.
-
-**Test: Affichage des options du dropdown lors du survol**
-
-- Ce qu'on teste: On vérifie si les options du dropdown sont affichées lorsque le curseur survole le menu.
-- Pourquoi on le teste: On vérifie que les options du dropdown apparaissent comme prévu lors du survol.
-- Type de test: Test d'intégration.
-
-**Test: Masquage des options du dropdown lorsque le curseur quitte le survol**
-
-- Ce qu'on teste: On vérifie si les options du dropdown sont masquées lorsque le curseur quitte le menu.
-- Pourquoi on le teste: On vérifie que les options du dropdown disparaissent comme prévu lorsque le survol est terminé.
-- Type de test: Test d'intégration.
 
 
 ## Etudiant 2

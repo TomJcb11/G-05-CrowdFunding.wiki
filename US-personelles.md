@@ -68,6 +68,20 @@ On voit tout de suite les projets qui cherchent des bénévoles car ils possède
 L'état des projets est aussi affiché (un cadenas si le projet est terminé, un "v" vert s'il est en cours et un "x" rouge s'il a été suspendu). Le cadre du projet revêt aussi la couleur de l'état du projet.
 
 
+![UStom1](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/99f4f64f-3e97-4c97-a092-cfabb771b9ca)
+![UStom2](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/0e1f9de3-42a5-4832-967c-758c5ca8f5bb)
+![UStom3](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/8e90bd08-41a6-4f2f-b91d-1b9acaac2a00)
+
+
+
+
+
+
+
+
+
+
+
 ## US perso étudiant 2 [Delaunois Louis]
 
 ### 1. Analyse de la US individuelle

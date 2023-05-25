@@ -60,13 +60,22 @@ Les projets sont présentés avec les éléments suivants : le nom du projet, l'
 
 
 ![UStom1](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/99f4f64f-3e97-4c97-a092-cfabb771b9ca)
-![UStom2](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/0e1f9de3-42a5-4832-967c-758c5ca8f5bb)
-![UStom3](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/8e90bd08-41a6-4f2f-b91d-1b9acaac2a00)
+***
+
+
+En cliquant sur l'un des tags correspondant aux objectifs de développement durable, vous serez présenté avec une sélection de projets en relation avec ce tag spécifique. Cette fonctionnalité vous permettra de filtrer et de personnaliser vos choix en affichant uniquement les projets pertinents liés à cet objectif particulier.
 
 
 
+![UStom3](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/8fd73975-7772-4e75-87ab-94ec46ac7f0e)
+***
 
 
+Lorsque vous cliquez sur un projet, vous aurez accès à des informations détaillées le concernant. Vous pourrez ainsi explorer en profondeur les détails et la nature du projet. Si le projet est encore en cours, vous aurez la possibilité de participer en utilisant un bouton dédié spécifiquement à cette action. Cela vous offrira l'opportunité de vous engager activement dans le projet et de contribuer à sa réalisation.
+
+
+![UStom2](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/7de1a7e0-8b96-4d4c-99c7-e0a5c32004c6)
+![UStom4](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/4dd1a342-169f-452e-97a0-db5a01944843)
 
 
 

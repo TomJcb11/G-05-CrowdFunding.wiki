@@ -77,7 +77,9 @@ Lorsque vous cliquez sur un projet, vous aurez accès à des informations détai
 ![UStom2](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/7de1a7e0-8b96-4d4c-99c7-e0a5c32004c6)
 ![UStom4](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/4dd1a342-169f-452e-97a0-db5a01944843)
 
+### 3. Partie Test
 
+Dans la [partie dédiée aux test](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/Testing#etudiant-1-jacob-thomas), vous trouverez un espace spécifiquement conçu pour effectuer des tests et des vérifications. Cette section vous permettra d'évaluer différentes fonctionnalités, de repérer d'éventuels problèmes et de vous assurer du bon fonctionnement du site. 
 
 
 

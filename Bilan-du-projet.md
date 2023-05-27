@@ -42,10 +42,7 @@ un peu la même chose que pour l'organisation de groupe
 [lien vers le clockify pour une précision maximale](https://app.clockify.me/dashboard)
 
 
-_[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
-
-
-_[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
+Les US pricipales que nous avons choisies comme Us personelles et quelques autres ont été implémentées le reste sera pour une future amélioration du site
 
 # Bilan global de la réalisation
 
@@ -57,11 +54,15 @@ _[Descriptions des fonctionnalités réalisées aux différentes étapes du proj
 
 _[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
 
+Assez tôt nous avons changé de modèle pour la base de données d'un modèle NoSQL vers un PSQL qui est un modèle relationel, quelques choix UI comme la [disparition de la Searchbar](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#2-bilan-final-de-lus) aussi sont détaillés dans  les US personelles. 
+
 ## Bugs résiduels / dette technique
 
-_[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+Passer directement par un ORM nous aurait fait gagner du temps .
+dette technique:  sécurisation sommaire juste un HTTPS donc protection faible
 
 
 # Bilans individuels
 
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
+## Thomas Jacob
+J'ai beaucoup apprécié ce projet car je partais de rien au début et je suis arrivé à un résultat qui me satisfait conpte tenu du contexte dans lequel le projet a été réalisé (nous étions tous surmenés pendant tout le quadrimestre et n'avons pas manqués d'en faire part à notre professeur qui a été compréhensif)

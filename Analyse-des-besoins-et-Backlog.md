@@ -83,7 +83,7 @@ Le site s'autofinancerait grêce à une faible comission sur les paiements et le
 
 1. Présentation des principes de conception UI/UX 
 
-[mention de l'apercu et l'organisation du site](https://fr.fiverr.com/?utm_source=google&utm_medium=cpc-brand&utm_campaign=G_BE-EN_Brand&utm_term=one-fiverr_(exact)&utm_content=AdID^553700574699^Keyword^fiverr^Placement^^Device^c&caid=406997948&agid=33518393468&ad_id=553700574699&kw=fiverr&lpcat=br_general&show_join=true&gclid=CjwKCAjw1MajBhAcEiwAagW9MRt8GwnKsqzfA12o2PXFyXcaKSGif3MBjq0c0lrKfG1A7EZqMt96PhoC2s8QAvD_BwEation )
+[mention de l'apercu et l'organisation du site](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/Analyse-des-besoins-et-Backlog#description-du-projet )
 
 2. Design
  

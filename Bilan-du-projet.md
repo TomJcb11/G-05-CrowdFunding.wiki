@@ -66,3 +66,6 @@ dette technique:  sécurisation sommaire juste un HTTPS donc protection faible
 
 ## Thomas Jacob
 J'ai beaucoup apprécié ce projet car je partais de rien au début et je suis arrivé à un résultat qui me satisfait conpte tenu du contexte dans lequel le projet a été réalisé (nous étions tous surmenés pendant tout le quadrimestre et n'avons pas manqués d'en faire part à notre professeur qui a été compréhensif)
+
+## Alex Apostolidis
+J'aurais souhaité avoir plus de temps pour me consacrer pleinement à l'apprentissage du développement web. En effet, j'ai été quelque peu absorbé par le cours d'administration 2, ce qui m'a empêché d'explorer pleinement mes idées dans ce projet de développement. J'aurais aimé pouvoir approfondir mes connaissances et en apprendre davantage dans ce domaine.

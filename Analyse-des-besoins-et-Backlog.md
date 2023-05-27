@@ -29,6 +29,7 @@ Nous avions d'abord convenu avec le client de rendez vous fréquents. Par la sui
 |Préparation du coaching 8 | Réalisation des test sur les US perso| ca n'intéresse pas le client donc /|
 |Préparation du coaching 9 | Merge des branches jusqu'a présent distinctes|/|
 |Préparation du coaching 10| Merge des branches jusqu'a présent distinctes |/|
+|Fin duu projet| Mise en ligne du site| whaaaaaaaaaaaaaaaaaa , je suis satisfait|
 
 
 

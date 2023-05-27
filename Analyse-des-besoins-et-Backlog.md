@@ -87,7 +87,6 @@ Le site s'autofinancerait grêce à une faible comission sur les paiements et le
 
 2. Design
  
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 Le client nous a commandé un site assez neutre et pas dans un style aggressif. Nous avons opté pour un choix de vert et blanc 
 nous n'avons pas mis en place de police particulière car il ne s'agit là que de la version Beta qui doit avant tout être fonctionelle.

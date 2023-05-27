@@ -59,17 +59,21 @@ Suite à une analyse nous avons convenu que le modèle relationel était plus ap
 nous partirons donc sur PostgreSQL qui est une version préférée à MySQL
 ci joint une petite analyse du pourquoi on préfèrera PSQL ( Nous avons choisi de laisser l'analyse à des fins d'archivage) 
 
-Modèle relationnel et intégrité des données :
+1. Modèle relationnel et intégrité des données :
 
 PostgreSQL est une base de données relationnelle qui offre un modèle de données structuré et une intégrité des données plus rigoureuse. Cela signifie que vous pouvez définir des relations entre les tables, garantir l'intégrité référentielle et appliquer des contraintes de validation sur les données. Cela facilite la gestion des données complexes et assure la cohérence des informations dans votre application.
-Performance et extensibilité :
+
+2. Performance et extensibilité :
 
 PostgreSQL est connu pour ses performances élevées et sa capacité à gérer de gros volumes de données. Il est optimisé pour les opérations transactionnelles et les requêtes complexes, ce qui en fait un choix solide pour les sites web de grande envergure, tels que les réseaux sociaux. De plus, PostgreSQL offre des fonctionnalités avancées telles que la réplication, la partitionnement et le clustering, qui permettent de faire évoluer votre application pour gérer efficacement la croissance du trafic et des utilisateurs.
-Fonctionnalités avancées et extensibilité :
+
+3. Fonctionnalités avancées et extensibilité :
 
 PostgreSQL dispose d'un large éventail de fonctionnalités avancées, telles que les fonctions stockées, les déclencheurs, les vues matérialisées, les index avancés, les opérations géospatiales, etc. Ces fonctionnalités offrent une flexibilité et une puissance supplémentaires pour implémenter des fonctionnalités spécifiques à votre réseau social, comme la recherche avancée, la recommandation d'amis, la gestion des flux d'activités, etc. De plus, PostgreSQL bénéficie d'une communauté active qui développe régulièrement de nouvelles extensions et fonctionnalités pour étendre les capacités de la base de données.
 
-2. Diagrammes
+4. Diagrammes 
+
+(version Beta susceptible de changer dans le futur)
 
 ![image](https://user-images.githubusercontent.com/115076071/225457526-f42d43f4-5653-46e0-abef-8c8fb32cc47f.png)
 

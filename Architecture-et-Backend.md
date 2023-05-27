@@ -6,7 +6,7 @@ _[Schéma représentant l'architecture de l'application Web]_
 
 _[Explication textuelle du schéma]_  
   
-L'utilisateur interagit avec le FrontEnd (ANGULAR) via L'interface du site. L'ensemble des requête est géré par le BackEnd qui communique lui avec une API. Cette API fait jonction entre FRONT et BACKend. Le BackEnd (NodeJS) lui, reçoit les requêtes et interagit avec la base de donnée (MongoDB) afin qu'elle lui renvoie les données demandées, ou les stocke.  
+L'utilisateur interagit avec le FrontEnd (ANGULAR) via L'interface du site. L'ensemble des requête est géré par le BackEnd qui communique lui avec une API. Cette API fait jonction entre FRONT et BACKend. Le BackEnd (Express) lui, reçoit les requêtes et interagit avec la base de donnée (PostgreSQL) afin qu'elle lui renvoie les données demandées, ou les stocke.  
 
 # Backend
 
@@ -37,7 +37,7 @@ Cfr. détails du schéma
 
 # Base de données 
 
-[MongoDB]
+[PostgreSQL] dérivé de MySQL mais en mieux
 ## Différences entre MongoDB, MySQL et Cassandra
 * Type de base de données : MongoDB et Cassandra sont des bases de données NoSQL, tandis que MySQL est une base de données SQL relationnelle.
 * Structure de données : MongoDB stocke des données sous forme de documents BSON (JSON binaire) dans des collections, tandis que Cassandra stocke des données dans des colonnes de familles de colonnes et MySQL utilise des tables avec des relations entre elles.

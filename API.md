@@ -58,12 +58,20 @@ Les ressources delete :
 * Supprimer un message.
 
 choix de nommage :
-*     /api/users 
-*     /api/users/:id
-*     /api/projects
-*     /api/projects/:id
-*     /api/projects/:id/messages
-*     /api/projects/:id/messages/:id
+* /api/users 
+* /api/users/:id
+* /api/projects
+* /api/projects/:id
+* /api/projects/:id/messages
+* /api/projects/:id/messages/:id
+* / : Cette URL renvoie un message indiquant que vous êtes sur l'API.
+* /Donation : Cette URL renvoie un message indiquant que vous êtes sur l'API de donation.
+* /api/odd : Cette URL est utilisée pour obtenir la liste de tous les éléments "odd".
+* /api/odd/:name : Cette URL est utilisée pour obtenir tous les projets associés à un élément "odd" spécifique en fonction de son nom.
+* /api/project : Cette URL est utilisée pour obtenir la liste de tous les projets.
+* /api/project/:id : Cette URL est utilisée pour obtenir les détails d'un projet spécifique en fonction de son ID.
+* /api/:id_projet/Donation : Cette URL est utilisée pour obtenir les statistiques de don pour un projet spécifique en fonction de l'ID du projet.
+* /api/donation/send/:id/:id_ut : Cette URL est utilisée pour soumettre un don pour un projet spécifique en fonction de l'ID du projet et de l'ID de l'utilisateur.
 
 
 technologie utilisées :

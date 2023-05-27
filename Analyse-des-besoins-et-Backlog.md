@@ -83,7 +83,7 @@ Le site s'autofinancerait grêce à une faible comission sur les paiements et le
 
 1. Présentation des principes de conception UI/UX 
 
-[mention de l'apercu et l'organisation du site](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/Analyse-des-besoins-et-Backlog#description-du-projet )
+[mention de l'apercu et l'organisation du site](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/Frontend#5--fonctionnement )
 
 2. Design
  

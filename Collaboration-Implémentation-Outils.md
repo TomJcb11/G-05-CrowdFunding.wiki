@@ -6,7 +6,10 @@ L'équipe se tient en contact via des outils tels que Teams et Discord, et a mis
 
 ## Git 
 Nous utilisons Git à laide de [GitHub](https://github.com/TomJcb11/G-05-CrowdFunding) et de GitHub Desktop pour l'avancement du code. Chaque personne a sa propre branche au sein du projet et quand nous avons fini nos tests et que tout fonctionne, nous pouvons merger notre branche à la branche main.
-> _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
+
+attention remarque : nous avons attendu un peu trop longtemps avant de merge nos branches ce qui nous a amené à résoudre d'importants conflits. Nous retiendrons donc pour la prochaine fois de merge plus souvent de plus petit morceau de code. 
+
+
 
 ## Gestionnaire de tâches
 Le groupe utilise principalement [Trello](https://trello.com/b/bsMM6HTV/us) pour gérer ses tâches. Sur le Trello, nous pouvons retrouver les US et quelle personne se charge de la produire. De plus, nous avons des fiches liées aux coachings pour pouvoir suivre point par point l'avancée des prochains coachings.
@@ -24,7 +27,7 @@ Nous avons plusieurs types de fiches :
 
 ## Gestionnaire de temps
 Pour la gestion du temps, notre équipe a choisi l'application Clockify, car il nous apporte une gestion du temps détaillé, il permet des données précises sur les performances de l'équipe, l'avancement de chaque utilisateur et son développement. Il nous permet grâce à, ses graphiques mettre le point sur les zones ou l'équipe est en retard ou voir l'avancement même d'une tâche donnée. Très facile d'utilisation et à une extension sur Google chrome qui permet la prise en main et le démarrage du temps plus rapide.
-Notre [Clockify](https://app.clockify.me/tracker)
+Notre [Clockify](https://app.clockify.me/dashboard)
 
 ## Outils de communication et de partage
 Pour les outils de communications, nous avons choisi principalement DISCORD pour sa grande popularité (nous étions certains que chaque personne avait un compte), il est accessible d'utilisation grâce à son interface utilisateur très interactive, ses fonctionnalités très polyvalente

@@ -75,6 +75,7 @@ Tous les composants seront déclarés dans le dossier app, les contrôleur HTTP 
 ## 4. Apparence
 
 L'apercu du site à été retravaillé plusieurs fois et est encore susceptible de changer dans le futur. Voici la version actuelle avant le déploiement
+[version dernière en date ( US Thomas)](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#2-bilan-final-de-lus)
 ## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]

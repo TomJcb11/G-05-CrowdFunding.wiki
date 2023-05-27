@@ -26,6 +26,9 @@ Nous avions d'abord convenu avec le client de rendez vous fréquents. Par la sui
 |Préparation coaching 6 |Conception Wiki | /|
 |Préparation du coaching 7 8 ET 9  | Rédaction des US Perso  et des test associés| /|
 |Période de Pâques| Démo générale des US encore locale au client et prise en considération de ses commentaires| * Ajouter des couleurs pour différencier les différents statut des projets depuis la page d'acceuil * Sur la page de dons je veux voir le montant recu et le nombre de dons  * "c'est chiant de devoir encoder l'id d'un projet manuellement" |
+|Préparation du coaching 8 | Réalisation des test sur les US perso| ca n'intéresse pas le client donc /|
+|Préparation du coaching 9 | Merge des branches jusqu'a présent distinctes|/|
+|Préparation du coaching 10| Merge des branches jusqu'a présent distinctes |/|
 
 
 

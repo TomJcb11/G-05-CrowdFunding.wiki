@@ -29,7 +29,7 @@ Nous avions d'abord convenu avec le client de rendez vous fréquents. Par la sui
 |Préparation du coaching 8 | Réalisation des test sur les US perso| ca n'intéresse pas le client donc /|
 |Préparation du coaching 9 | Merge des branches jusqu'a présent distinctes|/|
 |Préparation du coaching 10| Merge des branches jusqu'a présent distinctes |/|
-|Fin duu projet| Mise en ligne du site| whaaaaaaaaaaaaaaaaaa , je suis satisfait|
+|Fin du projet| Présentation du la version Beta du site| whaaaaaaaaaaaaaaaaaa , je suis satisfait et souhaite continuer à développer ce projet|
 
 
 
@@ -50,7 +50,8 @@ Le client désire un site web dynamique accessible publiquement afin de :
 * Trouver des fonds (via paiements ou pub)
 
 La forme serait la suivante: 
-Un site à l'image de [Fiverr](https://fr.fiverr.com/?utm_source=google&utm_medium=cpc-brand&utm_campaign=G_BE-EN_Brand&utm_term=one-fiverr_(exact)&utm_content=AdID^553700574699^Keyword^fiverr^Placement^^Device^c&caid=406997948&agid=33518393468&ad_id=553700574699&kw=fiverr&lpcat=br_general&show_join=true&gclid=CjwKCAjw1MajBhAcEiwAagW9MRt8GwnKsqzfA12o2PXFyXcaKSGif3MBjq0c0lrKfG1A7EZqMt96PhoC2s8QAvD_BwE)
+
+Un site à l'image de [Fiverr](https://fr.fiverr.com/?utm_source=google&utm_medium=cpc-brand&utm_campaign=G_BE-EN_Brand&utm_term=one-fiverr_(exact)&utm_content=AdID^553700574699^Keyword^fiverr^Placement^^Device^c&caid=406997948&agid=33518393468&ad_id=553700574699&kw=fiverr&lpcat=br_general&show_join=true&gclid=CjwKCAjw1MajBhAcEiwAagW9MRt8GwnKsqzfA12o2PXFyXcaKSGif3MBjq0c0lrKfG1A7EZqMt96PhoC2s8QAvD_BwE) dans lequel une fois le compte créé on a accès à tous les projets en cours et on choisit celui/ceux que l'on veut soutenir ou auxquels on souhaite participer directement
 
 4. Objectif / valeur ajoutée du projet pour le client 
 

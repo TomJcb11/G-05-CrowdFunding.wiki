@@ -68,13 +68,13 @@ avec Bootstrap.Pour faire la mise en page de notre site web on va utiliser du sc
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-<img width="169" alt="Screenshot 2023-03-23 at 09 32 44" src="https://user-images.githubusercontent.com/113931682/227146736-6578dfae-f7ff-4052-85da-05732a21ba6a.png">
+Tous les composants seront déclarés dans le dossier app, les contrôleur HTTP dans le dossier du même nom et les routes dans le dossier lui aussi éponyme
+
+![Capture](https://github.com/TomJcb11/G-05-CrowdFunding/assets/113931682/04d58cc6-318d-4bd1-b8be-3e8155aafbd6)
 
 ## 4. Apparence
 
-<img width="1413" alt="Screenshot 2023-03-22 at 23 53 33" src="https://user-images.githubusercontent.com/113931682/227145466-96085bd8-b9eb-44b4-a370-4729c4f3ed68.png">
-
-
+L'apercu du site à été retravaillé plusieurs fois et est encore susceptible de changer dans le futur. Voici la version actuelle avant le déploiement
 ## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]

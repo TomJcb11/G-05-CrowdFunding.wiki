@@ -79,37 +79,13 @@ L'apercu du site à été retravaillé plusieurs fois et est encore susceptible 
 ## 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+Par exemple, au lancement de la page une recherche est faite sur la base de données pour récolter une série d'informations sur les projets afin de vous fournir un affichage adpaté aux informations recues (couleurs par exemple suite à la demande du client).  
 
 ### Notre politique UI 
 
-Nous avons souhaité que l'interface du site (pas encore terminée à l'heure actuelle) soit épurée et légère. 
+Encore une fois nous vous redirigeons sur [l'US de Thomas](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#2-bilan-final-de-lus), tout vous y sera expliqué aussi bien la UI que le fonctionement du site
 
-L'interfce est composée de plusieurs widget principaux que nous allons décrire sommairement ici:
 
-* Navbar 
-
-    * Le bouton HOME (avec le logo du site) qui vous ramène à la page d'acceuil du site.
-    * Un menu contextuel (de type ascenseur) composé des intitulés suivants: 
-
-        * Mon profil
-        * Mes projets
-        * Les projets auquels je participe
-        * Connexion/déconnection 
-    * Une searchbar pour chercher un projet de façon précise
-    * Un menu contextuel composé des intitulés suivants: 
-      
-        * Les projets en tendances (projets actif avec bcp de followers)
-        * un bouton qui ramène sur une page avec la liste des différents ODD 
-* Project box
-
-Le reste de la page du site sera composée de projets répartis sur 3-4 colonnes dépendant de la taille de l'écran, ces box présenteront les éléments suivants: 
-    * Une image de contexte pour le projet
-    * Le titre du projet
-    * L'objectif de la collecte
-    * Le statut du projet (une pastille de couleur pour l'état du projet) 
-    * recherche de bénévoles : oui/non
-    * lorsqu'on passe la souris sur le projet un descriptif apparait .
-    
 ### Notre politique UX
 
-l'idée est de faciliter l'utilisation du site pour un nouvel utilisateur par une série de fonctionnalités d'ordre pratique comme un affichage simple et clair de l'état des projets (objectif, statut,...). On veut éviter que notre utilisateur soit découragé par un site non-pratiquable.
+l'idée est de faciliter l'utilisation du site pour un nouvel utilisateur par une série de fonctionnalités d'ordre pratique comme un affichage simple et clair de l'état des projets (objectif, statut,...). On veut éviter que notre utilisateur soit découragé par un site non-pratiquable. En effet quoi de plus découurageant que des menu avec des options très selectes et à perte de vue . C'est ce que nous avons voulu éviter ici .

@@ -55,9 +55,17 @@ Un site à l'image de [Fiverr](https://fr.fiverr.com/?utm_source=google&utm_medi
 
 4. Objectif / valeur ajoutée du projet pour le client 
 
+Le projet ne rapporte au client rien de plus qu'un outil pour faire connaitre son projet et le rendre acessible partout
+
 5. Contraintes 
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+* Le client avait des idées de technologies (base non-relationelle) que nous jugions pas aussi performantes que les bases de données convetionelles comme PostgreSQL et a accepté directement nos remarques
+* Le client ne nous a pas imposé de travailler sur une architechture déjà existante (ce qui aurait été le cas si il avait déjà commencé à développer le site lui même), nous avons donc choisi des technologies performantes et suffisaments documentées pour être maintenable par n'importe qui dans le futur
+Nous somme donc partit sur un back-end composé de:
+    * Une base de données PostgreSQL
+    * Express JS comme environemment d'exécution
+qui communique avec un framework Javascript (Angular) comme front-end
 
 6. Alternatives existantes
  

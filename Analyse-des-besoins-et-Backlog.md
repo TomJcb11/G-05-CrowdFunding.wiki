@@ -41,12 +41,16 @@ voir quoi mettre dans la description
 2. Description  du besoin 
 Le client nous a donné ses exigeances à savoir 
  * Le site doit être simple à utiliser (**ERGONOMIE**)
- * Le site devra bloquer un certain type de contenu (**CONTROLE DU SUJET**)
  * Le site mettra fin aux projets inactifs (**MISE EN SOMMEIL**)
  * Chaque utilisateurs devra pouvoir lancer son projet (**ACCESSIBILITÉ**)
 3. Solution imaginée avec le client 
+Le client désire un site web dynamique accessible publiquement afin de :
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+* Permettre à n'importe qui de lancer son projet 
+* Trouver des fonds (via paiements ou pub)
+
+La forme serait la suivante: 
+Un site à l'image de [Fiverr](https://fr.fiverr.com/?utm_source=google&utm_medium=cpc-brand&utm_campaign=G_BE-EN_Brand&utm_term=one-fiverr_(exact)&utm_content=AdID^553700574699^Keyword^fiverr^Placement^^Device^c&caid=406997948&agid=33518393468&ad_id=553700574699&kw=fiverr&lpcat=br_general&show_join=true&gclid=CjwKCAjw1MajBhAcEiwAagW9MRt8GwnKsqzfA12o2PXFyXcaKSGif3MBjq0c0lrKfG1A7EZqMt96PhoC2s8QAvD_BwE)
 
 4. Objectif / valeur ajoutée du projet pour le client 
 

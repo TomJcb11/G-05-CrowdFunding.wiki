@@ -7,18 +7,22 @@ Notre client s'apelle Timothé Paquet, né en 2001, à l'heure actuelle c'est un
 # Contacts avec le client
 
 1. Organisation des interactions avec le client
-Nous avons convenu avec le client de plusieurs rendez-vous à hauteur d'environ 2 par mois afin de pouvoir lui faire état de l'avancement général du projet 
+Nous avions d'abord convenu avec le client de rendez vous fréquents. Par la suite nous avons opté pour des démonstrations (des fonctionalités primaires prises dans les US) et des conversations avec lui sous forme de messages discord.
 
 2. Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
+ ceci est une représentation non exhaustive des échanges avec le client. les idées principales de nos conversations sont l'essentiel à retenir ici: 
+
+
 
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-| 17/02/23     | 1 ère rencontre avec le client et établissement de ses besoins et d'éventuelles contraintes| le client nous a donné ses idées et nous allons préparer les notres|
-| congé de carnaval|réunion avec le client pour lui faire part de nos idées de fonctionalité| noter son feedback|
-|              |                       |                    |
+| 17/02/23     | 1 ère rencontre avec le client et établissement de ses besoins et d'éventuelles contraintes| Le client nous a donné ses idées et nous allons préparer les notres|
+|20/02/23| 2nd prise de contact avec le client ou nous avons fait part de nos remarques et de nos conseil (pas vueJS et pas de non relationel pour la base de données) | Le client valide nos remarques et nous laisse commencer
+|Préparation coaching 2|  Rédaction par nos soins d'user stories sur base des demandes client| / |
+|Préparation coaching 3| Choix d'un modèle back-end ,ici NodeJs comme environement d'exécution (Express js)| /|
+|Préparation coaching 4| Choix d'un modèle front-end, ici Angular JS| /|
+
 
 
 # Description du Projet

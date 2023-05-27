@@ -66,15 +66,17 @@ Nous somme donc partit sur un back-end composé de:
     * Une base de données PostgreSQL
     * Express JS comme environemment d'exécution
 
-    * qui communique avec un framework Javascript (Angular) comme front-end
+* qui communique avec un framework Javascript (Angular) comme front-end
 
 6. Alternatives existantes
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+Bien qu'il y aie des ressemblances avec Fiverr, nous n'avons pas connaissance d'autre solutions. 
 
 7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+Une fois la version Beta , si le client est satisfait il est question de finir le développement de ce projet courant de l'année pour le rendre utilisable au plus tôt. 
+
+Le site s'autofinancerait grêce à une faible comission sur les paiements et le visionnage de vidéos. 
 
 
 # Conception de l'UI

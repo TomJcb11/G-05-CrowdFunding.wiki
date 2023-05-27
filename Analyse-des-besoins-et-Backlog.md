@@ -65,7 +65,8 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 Nous somme donc partit sur un back-end composé de:
     * Une base de données PostgreSQL
     * Express JS comme environemment d'exécution
-qui communique avec un framework Javascript (Angular) comme front-end
+
+    * qui communique avec un framework Javascript (Angular) comme front-end
 
 6. Alternatives existantes
  

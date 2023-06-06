@@ -20,38 +20,39 @@ Tout projet étant perfectible nous pourrions toujours trouver des features symp
 
 # Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 ## Bilan de l'organisation du groupe
 
-réaliser des merges plus souvent afin de conserver un tronc commun plus complet. 
+Bonne communication, mais démarrage de l'implémentation tardif et mauvaise concordance des différentes version du code.
+Nous aurions pu penser à réaliser des merges plus souvent afin de conserver un tronc commun plus complet. 
 
 ## Bilan de l'utilisation de Git
 
-un peu la même chose que pour l'organisation de groupe 
+Un peu la même chose que pour l'organisation de groupe. 
+Utilisation efficace mais manquante de régularité et d'actualisation assez fréquentes.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
 + assez pratique pour planifier concrètement le travail et ce qui le compose
-- une chose de plus à suivre et à entretenir ( idéal si pouvait être intégré à l'IDE) 
+- une chose de plus à suivre et à entretenir (idéal si pouvait être intégré à l'IDE) 
 
 # Temps consacré au projet 
 
 [lien vers le clockify pour une précision maximale](https://app.clockify.me/dashboard)
 
-
-Les US pricipales que nous avons choisies comme Us personelles et quelques autres ont été implémentées le reste sera pour une future amélioration du site
+Les US principales que nous avons choisies comme Us personnelles et quelques autres ont été implémentées le reste sera pour une future amélioration du site
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-_[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
-
+* _Mi-Mars_ : réalisation d'un MVP viable et démarrage de l'implémentation.
+* _Fin avril_ : constatation d'un retard non négligeable par rapport aux coachings et aux Us personnelles. Restructure des éléments primordiaux et secondaires afin d'aller à l'essentiel.
+* _Mi-Mai_ : Us personnelles presque toutes implémentées et fonctionnelles indépendamment des autres. Début du merge global des Us entre elles.
+* _Fin Mai_ : App-Web quasi entièrement fonctionnelle. Manque l'hébergement et la sécurisation.
+ 
 ## Historique de conception
 
-_[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
-
-Assez tôt nous avons changé de modèle pour la base de données d'un modèle NoSQL vers un PSQL qui est un modèle relationel, quelques choix UI comme la [disparition de la Searchbar](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#2-bilan-final-de-lus) aussi sont détaillés dans  les US personelles. 
+Assez tôt nous avons changé de modèle pour la base de données d'un modèle NoSQL vers un PSQL qui est un modèle relationnel, quelques choix UI comme la [disparition de la Searchbar](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#2-bilan-final-de-lus) aussi sont détaillés dans  les US personnelles. 
 
 ## Bugs résiduels / dette technique
 
@@ -62,7 +63,12 @@ dette technique:  sécurisation sommaire juste un HTTPS donc protection faible
 # Bilans individuels
 
 ## Thomas Jacob
-J'ai beaucoup apprécié ce projet car je partais de rien au début et je suis arrivé à un résultat qui me satisfait conpte tenu du contexte dans lequel le projet a été réalisé (nous étions tous surmenés pendant tout le quadrimestre et n'avons pas manqués d'en faire part à notre professeur qui a été compréhensif)
+J'ai beaucoup apprécié ce projet car je partais de rien au début et je suis arrivé à un résultat qui me satisfait compte tenu du contexte dans lequel le projet a été réalisé (nous étions tous surmenés pendant tout le quadrimestre et n'avons pas manqués d'en faire part à notre professeur qui a été compréhensif)
 
 ## Alex Apostolidis
 J'aurais souhaité avoir plus de temps pour me consacrer pleinement à l'apprentissage du développement web. En effet, j'ai été quelque peu absorbé par le cours d'administration 2, ce qui m'a empêché d'explorer pleinement mes idées dans ce projet de développement. J'aurais aimé pouvoir approfondir mes connaissances et en apprendre davantage dans ce domaine.
+
+## Louis Delaunois
+Globalement, au vu du retard accumulé et des différents problèmes rencontrés, je trouve que nous sommes arrivés à un résultat approximativement viable. Certes, un résultat décevant et loin de l'idée que nous avions de base, cela dû aux difficultés d'apprentissage des technologies choisies et à une certaine perte de temps et d'énergie engendrée par un autre cours (Admin II). Nous ne pouvons nier également un grand manque d'organisation et un démarrage tardif. Je suis en quelques sortes content d'avoir un résultat "fonctionnel" bien que non aboutit ni esthétiquement fini, mais en d'autres déçu de par l'impossibilité de s'impliquer à 100% dans l'apprentissage des langages, la bonne compréhension des échéances et l'application / développement du projet.
+
+## Lucian Charlot

@@ -1,8 +1,5 @@
 # Bilan de la web app réalisée
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
-
-
 Nous sommes arrivé au bout de la 1ere version du projet comme convenu avec le client qui voulait nous tester pour la réalisation de son site ,et au vu de sa satisfaction nous proposera de continuer le développement vers une version plus complète et plus aboutie.
 Tout projet étant perfectible nous pourrions toujours trouver des features sympa à ajouter ou à repenser, mais compte tenu du rythme assez intense de cette 2 eme année il aurait été compliqué de parvenir à un résultat aussi bon que nous l'aurions voulu. Néanmoins nous somme assez satisfait de notre projet. 
 
@@ -11,13 +8,13 @@ Tout projet étant perfectible nous pourrions toujours trouver des features symp
 ## Thomas Jacob
 
 * Notre Projet est doté d'un affichage dit responsive ce qui le rend accessible sur des mobiles ou de petits écrans ( 3 types d'affichages existants).
-* Différents systèmes de filtres sur les projets depuis la page d'acceuil..
+* Différents systèmes de filtres sur les projets depuis la page d'accueil..
 
 ## Alex Apostolidis
 
 * Nous avons mis en place un ORM (sequelize) qui dresse dynamiquement une base de données sur base de ce qu'on lui demande.
 
-## Etudiant 3
+## Louis Delaunois
 
 ## Etudiant 4
 

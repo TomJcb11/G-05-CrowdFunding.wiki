@@ -132,7 +132,15 @@ Laisse un champ vide dans le formulaire :
 - Sortie attendue : vérifie si la classe ng-invalide est présente sur le champ si oui envoie true
 
 
-## Etudiant 3
+## Etudiant 3 Louis Delaunois  
+
+| Numéro du Test | Description | Valeurs d'Input | Valeurs d'Output | Technologie de Test |
+| -------------- | ----------- | --------------- | ---------------- | ------------------ |
+| 1 | Le composant doit être créé correctement | N/A | Vérifie si le composant a été créé | Jasmine, Angular Testing Utilities |
+| 2 | `getStats` doit être appelé lors de l'initialisation du composant (ngOnInit). Les variables `count` et `recolte_projet` du composant doivent être mises à jour avec les valeurs retournées par la fonction `getStats` | N/A | `count`: 5, `recolte_projet`: 500 | Jasmine, Angular Testing Utilities |
+| 3 | La soumission du formulaire avec une réponse de statut 200 doit appeler `submitDonation` et réinitialiser le formulaire. Le routeur doit naviguer vers "/" | `montant_don`: 100, `message_don`: 'Great work!', `mode_paiement`: 'Paypal' | `montant_don`: 0, `message_don`: '', `mode_paiement`: 'Bancontact' | Jasmine, Angular Testing Utilities |
+| 4 | La soumission du formulaire avec une réponse de statut qui n'est pas 200 doit appeler `submitDonation` et réinitialiser le formulaire | `montant_don`: 100, `message_don`: 'Great work!', `mode_paiement`: 'Paypal' | `montant_don`: 0, `message_don`: '', `mode_paiement`: 'Bancontact' | Jasmine, Angular Testing Utilities |
+| 5 | `getStats` doit être appelé pour rafraîchir les statistiques après la soumission du formulaire. Les variables `count` et `recolte_projet` du composant doivent être mises à jour avec les nouvelles valeurs retournées par la fonction `getStats` | `montant_don`: 100, `message_don`: 'Great work!', `mode_paiement`: 'Paypal' | `count`: 10, `recolte_projet`: 1000 | Jasmine, Angular Testing Utilities |
 
 ## Etudiant 4
 

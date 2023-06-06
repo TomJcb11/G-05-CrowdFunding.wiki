@@ -12,9 +12,11 @@ Tout projet étant perfectible nous pourrions toujours trouver des features symp
 
 ## Alex Apostolidis
 
-* Nous avons mis en place un ORM (sequelize) qui dresse dynamiquement une base de données sur base de ce qu'on lui demande.
+* Nous avons mis en place un ORM (Sequelize) qui dresse dynamiquement une base de données sur base de ce qu'on lui demande.
 
 ## Louis Delaunois
+
+* Dans le but de suivre une ligne de développement déjà entretenue au sein de l'Ephec qu'est le développement durable / l'aide pour tous, nous nous sommes directement tourné vers le développement d'une Web App de dons envers des œuvres caritatives avec l'ambition qu'elle puisse sortir du lot et rejoindre les idéaux partagés par notre structure d'enseignement.
 
 ## Etudiant 4
 

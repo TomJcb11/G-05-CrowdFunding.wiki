@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 Jacob Thomas | TomJcb11 | [Lien US] | [Lien US] 
 Apostolidis Alex | AlexApostolidis | [Lien US] | [Lien US] 
-Delaunois Louis | Louidgi-Git | [Lien US] | [Lien US] 
+Delaunois Louis | Louidgi-Git | [Lien US](https://github.com/TomJcb11/G-05-CrowdFunding/wiki/US-personelles#us-perso-étudiant-2-delaunois-louis) | [Lien US] 
 Charlot Louis | Luciancharlot | [Lien US] | [Lien US]
 Perremans Emilien | EmilienPerremans (404 not found)| [Lien US] | [Lien US]
 

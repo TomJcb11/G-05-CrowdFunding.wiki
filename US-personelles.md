@@ -118,7 +118,11 @@ Dans la [partie dédiée aux test](https://github.com/TomJcb11/G-05-CrowdFunding
 
 * [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
-### 3. Bilan
+### 3. Bilan  
+Voici premièrement la page correspondante à l'affichage d'un projet, sur laquelle se trouve le bouton 'faire un don' qui redirige vers ma page de donation.  
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/120590260/1f5da987-97aa-45d2-8d6c-33f326be0f5c)  
+Ensuite lors de l'interaction avec ce bouton, nous sommes redirigés vers la page permettant à l'utilisateur d'effectuer un don du montant de son choix. On peut également constater qu'à l'initialisation de la page, les données préexistantes relatives au projet sont actualisées. Ensuite, après avoir complété le formulaire, l'appui sur le bouton faire un don envoie les données vers le service s'occupant de cette fonctionnalité, et après avoir passé quelques conditions, si l'ensemble des données est correcte, les données sont ajoutés aux bons endroits dans la base de donnée. Si l'ajout se passe comme prévu, le Backend retourne un statut 200 (OK), et dès lors les données de la page sont actualisées en direct, et l'utilisateur est redirigé vers le menu principal. Le cas échéant, un message d'erreur s'affiche avec l'erreur en question, et l'utilisateur est invité a patienter ou réessayer.  
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/120590260/29fba224-062a-423c-bf62-a890454ac2cf)  
 
 ## US perso étudiant 3 [Alex Apostolidis]
 

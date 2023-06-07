@@ -164,11 +164,56 @@ Toutes les information de l'utilisateur son stocké sur la db, le site récupèr
 ## US perso étudiant 4 Lucian Charlot
 
 ### 1. Analyse de la US individuelle
-#### 1. Visualiser mes projets
-En tant qu'utilisateur de la plateforme, je voudrais pouvoir avoir une vue d'ensemble des mes projets, afin de pouvoir gérer mes différents projets
-![my_projects](https://user-images.githubusercontent.com/91597965/223739510-1e90fd70-7bb6-4861-9e0a-5f44b3d386f5.jpg)
-#### 3. Modifier son propre projet 
-En tant qu’administrateur de mon projet, je voudrais pouvoir modifier mon propre projet, afin de pouvoir mettre le mettre a jour sur d'éventuelle nouvelles d'avancement du projet 
+* Titre 
+    * En tant que visiteur et créateur de projets du site de crowdfunding, je souhaite pouvoir voir mes propre projets, afin de potentiellement les modifier ou supprimer.
+
+* Description :
+    * Lorsque je visite le site de crowdfunding, je souhaite être en mesure de voir les projet quels projet jai créer, pouvoir modifier le modifier ou le supprimer.
+
+* Critères d'acceptation : 
+    * Les créateur de projets peuvent voir leurs diffèrent projets créé.
+    * Les créateur de projets peuvent voir uniquement leurs diffèrent projets créé.
+    * Les créateur de projets peuvent modifier les champs de leurs choix pour leurs diffèrent projets créé.
+    * Les créateur de projets peuvent supprimer leurs diffèrent projets créé.
+
+
+* Importance : 
+    * 5/5 
+
+* Estimation de la complexité :
+    * Je considère que cette fonctionnalité est de complexité modérée. Elle nécessite de pouvoir faire des put et des delete vers la base de donnée, la mise en place d'une interface utilisateur conviviale et facile d'utilisation.
+
+* Prérequis techniques : 
+    * Intégration d'une page de modification des champs importants.
+    * Intégration d'une suppression des projets souhaiter.
+    * Intégration d'une vérification de suppression.
+    * Interface utilisateur conviviale conviviale et facile d'utilisation.
+* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+
+### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+
+Voici premièrement la page correspondante à l'affichage des projets créé par l'utilisateur 1.  
+
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/91597965/91792c31-f1f2-411e-b004-c71fc980f7e2) 
+
+En cliquant sur les 3 petits points en haut a droite du projet un menu apparait pour pouvoir modifier ou supprimer un projet.
+
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/91597965/d285dd79-6947-4d31-a20a-54e53d8b5672)
+
+Si on appuie sur "supprimer" une fenêtre de vérification apparait pour être sur que vous vouliez bien supprimer votre projet.
+
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/91597965/892bf954-b530-4f57-84dc-b28b30df1e72)
+
+En appuyant sur le bouton "modifier" on est redirigé vers la le formulaire de modification.
+
+![image](https://github.com/TomJcb11/G-05-CrowdFunding/assets/91597965/1963e760-9b89-4227-b531-b6b758d10762)
+ 
+Les modification seront alors envoyée a la base de donnée et vous serez rediriger vers la page de vos projets avec vos projets mis a jours.
+### 3. Bilan  
+L'US a été créée de manière assez fluide. La première difficulté a été de bien comprendre le fonctionnement d'Angular. l'affichage des projets en fonction du créateur ont été assez facile a implémenter. La deuxième difficulté a été de pouvoir récupéré les infos du projet en arrivant sur le formulaire de modification. Ensuite la modification vers la base de donnée ma pris pas mal de temps a réaliser. 
+L'US fut intéressante a mettre en place car en plus de faire des simple get on a aussi du faire des put pour bien modifier notre base de donnée. 
 
 ## US perso étudiant 5 Perremans Emilien
 
